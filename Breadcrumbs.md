@@ -1,5 +1,4 @@
 ### HTML:
-`
 <ng-container *ngIf="breadcrumbConfigs && breadcrumbConfigs.length">
 
     <ul class="breadcrumb" *ngIf="(type !== 'truncation') || ( type == 'truncation' && breadcrumbConfigs.length <= 2)" [ngClass]="{
@@ -56,4 +55,3 @@
     </ul>
 
 </ng-container>
-`
