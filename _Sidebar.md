@@ -12,7 +12,7 @@
 ### **3. Style**
 > * [Import fonts csss](https://github.com/quan1997ap/angular-app-note/wiki/3.1.-Styles---Import-fonts)
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
-> *[Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
+> * [Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
 
 ### **4. Other**
 
