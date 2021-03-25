@@ -10,6 +10,7 @@ $font-style: "Regular",
 "Book",
 "Italic",
 "MediumItalic";
+
 // ttf
 @each $font in $font-family-otf {
     @each $style in $font-style {
@@ -48,7 +49,8 @@ $font-style: "Regular",
     }
 }
 ```
-### flicker 
+### flicker
+``` 
 .flicker {
     animation: flicker-animation 1s linear infinite;
     -webkit-animation: flicker-animation 1s linear infinite;
@@ -65,3 +67,4 @@ $font-style: "Regular",
     }
 }
 
+```
