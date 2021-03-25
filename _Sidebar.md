@@ -12,3 +12,5 @@
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
 
 ### **4. Other**
+
+### **5. PrimeNG bugs + fix**
