@@ -1,5 +1,5 @@
 ### HTML:
-` <ng-container *ngIf="breadcrumbConfigs && breadcrumbConfigs.length">
+`<ng-container *ngIf="breadcrumbConfigs && breadcrumbConfigs.length">
 
     <ul class="breadcrumb" *ngIf="(type !== 'truncation') || ( type == 'truncation' && breadcrumbConfigs.length <= 2)" [ngClass]="{
         'long-wrap': type == 'long-wrap',
@@ -142,8 +142,7 @@ $height-item: 28px; // = 2 * $font-size
 `
 
 ### COMPONENTS:
-`
-// https://dev.to/zhiyueyi/create-a-simple-breadcrumb-in-angular-ag5
+`// https://dev.to/zhiyueyi/create-a-simple-breadcrumb-in-angular-ag5
 import { ChangeDetectorRef, Input } from '@angular/core';
 import { Component, OnInit } from "@angular/core";
 import {
@@ -239,6 +238,4 @@ export interface Breadcrumb {
   label: string;
   url: string;
   icon: string;
-}
-
-`
+}`
