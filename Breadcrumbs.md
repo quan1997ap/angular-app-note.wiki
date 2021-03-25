@@ -11,57 +11,58 @@ USE
 ```
 import { BreadcrumbsModule } from 'vcs-material';
 
-      const routes: Routes = [
+const routes: Routes = [
 
-        // breadcrumbs with static lable
+  // breadcrumbs with static lable
+  {
+    path: 'breadcrumbs',
+    component: BreadcrumbsComponent,
+    data: {
+      breadcrumb: [
         {
-          path: 'breadcrumbs',
-          component: BreadcrumbsComponent,
-          data: {
-            breadcrumb: [
-              {
-                label: 'Home',
-                url: '/',
-              },
-              {
-                label: 'Breadcrumbs',
-                url: '/component/breadcrumbs',
-                icon: 'vcs-layout-dashboard'
-              },
-              {
-                label: 'Detail',
-              }
-            ]
-          }
+          label: 'Home',
+          url: '/',
         },
-        // breadcrumbs with dynamic lable ( get data from params )
         {
-          path: ':id/:name/detail',
-          component: DatasourceDetailComponent,
-          data: {
-            breadcrumb: [
-              {
-                label: 'Home',
-                url: '/'
-              },
-              {
-                label: 'Datasources',
-                url: '/datasource-management'
-              },
-              {
-                label: '//:name//',
-              }
-            ]
-          }
+          label: 'Breadcrumbs',
+          url: '/component/breadcrumbs',
+          icon: 'vcs-layout-dashboard'
+        },
+        {
+          label: 'Detail',
         }
       ]
+    }
+  },
+  // breadcrumbs with dynamic lable ( get data from params )
+  {
+    path: ':id/:name/detail',
+    component: DatasourceDetailComponent,
+    data: {
+      breadcrumb: [
+        {
+          label: 'Home',
+          url: '/'
+        },
+        {
+          label: 'Datasources',
+          url: '/datasource-management'
+        },
+        {
+          label: '//:name//',
+        }
+      ]
+    }
+  }
+]
 
-      @NgModule({
-        imports: [
-          BreadcrumbsModule,
-          RouterModule.forChild(routes)
-        ]
-      })
+
+@NgModule({
+  imports: [
+    BreadcrumbsModule,
+    RouterModule.forChild(routes)
+  ]
+})
 ```
 
 ### HTML:
