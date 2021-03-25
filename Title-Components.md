@@ -1,3 +1,16 @@
+### USE
+- routing.modules.ts
+```
+const routers: Router = [
+  {
+    path: 'abc',
+    data: {
+      headerTitle: 'Đây là title của ABC' 
+    }
+  }
+]
+```
+
 ### HTML
 ```
 <span *ngIf="headerTitle" class="page-title">
