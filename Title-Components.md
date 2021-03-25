@@ -7,6 +7,26 @@ const routers: Router = [
     data: {
       headerTitle: 'Đây là title của ABC' 
     }
+  },
+  {
+    path: ':id/:name/detail',
+    component: DatasourceDetailComponent,
+    data: {
+      headerTitle: '//:name//',
+      breadcrumb: [
+        {
+          label: 'Home',
+          url: '/'
+        },
+        {
+          label: 'Datasources',
+          url: '/datasource-management'
+        },
+        {
+          label: '//:name//',
+        }
+      ]
+    }
   }
 ]
 ```
