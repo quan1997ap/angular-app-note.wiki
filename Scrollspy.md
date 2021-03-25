@@ -68,7 +68,7 @@
       }
 
       ngOnInit() {
-                // Sử dụng khi có fixed header hoặc có tab. Khi load lại page sẽ đưa về tab mặc định.
+        // Sử dụng khi có fixed header hoặc có tab. Khi load lại page sẽ đưa về tab mặc định.
         this.scrollSpyService.setCurrentTabIndex(0);
       }
 
