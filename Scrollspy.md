@@ -60,32 +60,6 @@ export class ScrollSpyDirective {
 
 ```
 
-### scroll-spy.module.ts 
-
-```
-import { NgModule } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { ScrollSpyDirective } from './scroll-spy.directive';
-import { ScrollSpyService } from './scroll-spy.service';
-
-@NgModule({
-    imports: [
-        CommonModule,
-    ],
-    declarations: [
-        ScrollSpyDirective
-    ],
-    exports: [
-        ScrollSpyDirective
-    ],
-    providers: [
-        ScrollSpyService
-    ],
-})
-export class ScrollSpyModule { }
-
-```
-
 ### scroll-spy.service.ts
 ```
 import { Injectable } from '@angular/core';
@@ -141,5 +115,31 @@ export class ScrollSpyService {
   }
 
 }
+
+```
+
+### scroll-spy.module.ts 
+
+```
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { ScrollSpyDirective } from './scroll-spy.directive';
+import { ScrollSpyService } from './scroll-spy.service';
+
+@NgModule({
+    imports: [
+        CommonModule,
+    ],
+    declarations: [
+        ScrollSpyDirective
+    ],
+    exports: [
+        ScrollSpyDirective
+    ],
+    providers: [
+        ScrollSpyService
+    ],
+})
+export class ScrollSpyModule { }
 
 ```
