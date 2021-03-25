@@ -10,7 +10,8 @@
 ### **3. Style**
 > * [Import fonts csss](https://github.com/quan1997ap/angular-app-note/wiki/3.1.-Styles---Import-fonts)
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
-
+> * [Join](https://github.com/quan1997ap/angular-app-note/wiki/2.2.-Pipe-Join)
+> * [First letter](https://github.com/quan1997ap/angular-app-note/wiki/2.3.-Pipe-First-Letter)
 ### **4. Other**
 
 ### **5. PrimeNG bugs + fix**
