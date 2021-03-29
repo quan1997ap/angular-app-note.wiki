@@ -13,7 +13,7 @@
 > * [Import fonts csss](https://github.com/quan1997ap/angular-app-note/wiki/3.1.-Styles---Import-fonts)
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
 > * [Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
-> * [ngcontent](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
+> * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 
 ### **4. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
