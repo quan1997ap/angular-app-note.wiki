@@ -19,4 +19,6 @@
 > * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 
-### **5. PrimeNG bugs + fix**
+### **5. RXJS**
+
+### **6. PrimeNG bugs + fix**
