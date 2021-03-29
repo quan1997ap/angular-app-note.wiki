@@ -16,5 +16,6 @@
 
 ### **4. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
+> * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 
 ### **5. PrimeNG bugs + fix**
