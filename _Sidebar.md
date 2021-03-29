@@ -15,5 +15,6 @@
 > * [Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
 
 ### **4. Other**
+> * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
 
 ### **5. PrimeNG bugs + fix**
