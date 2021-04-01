@@ -22,3 +22,5 @@
 ### **5. RXJS**
 
 ### **6. PrimeNG bugs + fix**
+
+### **7. File note**
