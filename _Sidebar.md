@@ -23,7 +23,7 @@
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 
 ### **6. RXJS**
-
+> * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
 ### **7. PrimeNG bugs + fix**
 
 ### **8. File note**
