@@ -21,6 +21,8 @@
 > * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 > * [change detection](https://github.com/quan1997ap/angular-app-note/wiki/4.3-Change-detection)
+> * [Router Change](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Router-Change)
+
 ### **5. JS function**
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 
