@@ -34,6 +34,7 @@
 
 ### **9. Library**
 > * [exceljs](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-exceljs)
+> * [Angular Overlay](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-Overlay)
 
 ### **10. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
