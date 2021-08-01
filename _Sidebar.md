@@ -15,13 +15,14 @@
 > * [Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
 > * [Set HEIGHT, get HEIGHT](https://github.com/quan1997ap/angular-app-note/wiki/3.4.-Set-HEIGHT,-get-HEIGHT)
 > * [Dynamic Layout](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
+> * [Dynamic Layout](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
 
 ### **4. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
 > * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 > * [change detection](https://github.com/quan1997ap/angular-app-note/wiki/4.3-Change-detection)
-> * [Router Change](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Router-Change)
+> * [Over flow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Over-flow-v%C3%A0-Custom-scroll)
 
 ### **5. JS function**
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
