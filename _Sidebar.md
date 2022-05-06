@@ -49,4 +49,5 @@
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
 
 ### **12. Set ENV**
+> * [Software ENV config](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Config)
 
