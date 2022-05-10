@@ -44,7 +44,7 @@
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
 
 ### **11. Visual Studio Code**
-> * [TÙy chỉnh](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
+> * [Tùy chỉnh](https://github.com/quan1997ap/angular-app-note/wiki/11.1-T%C3%B9y-ch%E1%BB%89nh-Visual-Studio-Code)
 
 ### **12. Nginx**
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
