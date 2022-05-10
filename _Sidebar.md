@@ -38,6 +38,7 @@
 > * [exceljs](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-exceljs)
 > * [Angular Overlay](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-Overlay)
 > * [Upload File](https://github.com/quan1997ap/angular-app-note/wiki/9.3-Upload-File)
+> * [Highcharts](https://github.com/quan1997ap/angular-app-note/wiki/9.4.-Highcharts)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Ui-lib)
 
 ### **10. Test Note**
