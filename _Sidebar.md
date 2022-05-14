@@ -16,6 +16,7 @@
 > * [Set HEIGHT, get HEIGHT](https://github.com/quan1997ap/angular-app-note/wiki/3.4.-Set-HEIGHT,-get-HEIGHT)
 > * [Dynamic Layout](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
+> * [BEM](https://github.com/quan1997ap/angular-app-note/wiki/3.6.-BEM)
 
 ### **4. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
