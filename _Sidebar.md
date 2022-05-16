@@ -24,7 +24,8 @@
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 > * [change detection](https://github.com/quan1997ap/angular-app-note/wiki/4.3-Change-detection)
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
-> * [Angular Form](https://github.com/quan1997ap/angular-app-note/wiki/4.-Angular-Form)
+> * [Angular Form - Reactive Form](https://github.com/quan1997ap/angular-app-note/wiki/4.-Angular-Form)
+> * [Angular Form - Template driven form](https://github.com/quan1997ap/angular-app-note/wiki/4.2-Angular-Form---template-driven-form)
 > * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 
 ### **5. JS function**
