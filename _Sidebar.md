@@ -30,6 +30,7 @@
 
 ### **5. JS function**
 > * [Hoisting-javascript](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Hoisting-javascript)
+> * [var-let-const](https://github.com/quan1997ap/angular-app-note/wiki/5.2-var,-let-v%C3%A0-const)
 
 ### **6. RXJS**
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
