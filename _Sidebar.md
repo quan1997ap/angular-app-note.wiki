@@ -29,7 +29,7 @@
 > * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 
 ### **5. JS function**
-> * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
+> * [Hoisting-javascript](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Hoisting-javascript)
 
 ### **6. RXJS**
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
