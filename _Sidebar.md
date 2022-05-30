@@ -5,7 +5,7 @@
 > * [Page Title](https://github.com/quan1997ap/angular-app-note/wiki/1.3.-Components---Title)
 
 ### **2. Directive**
-> * [Safe - innerHTML](https://github.com/quan1997ap/angular-app-note/wiki/2.1.-Pipe-safe) 
+> * [Tab to next control](Custom tab to next control) 
 
 ### **3. Pipe**
 
