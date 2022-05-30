@@ -4,12 +4,12 @@
 > * [Scroll Spy](https://github.com/quan1997ap/angular-app-note/wiki/1.2.-Component----Scrollspy)
 > * [Page Title](https://github.com/quan1997ap/angular-app-note/wiki/1.3.-Components---Title)
 
-### **2. Pipe**
+### **2. Directive**
 > * [Safe - innerHTML](https://github.com/quan1997ap/angular-app-note/wiki/2.1.-Pipe-safe) 
-> * [Join](https://github.com/quan1997ap/angular-app-note/wiki/2.2.-Pipe-Join)
-> * [First letter](https://github.com/quan1997ap/angular-app-note/wiki/2.3.-Pipe-First-Letter)
 
-### **3. Style**
+### **3. Pipe**
+
+### **4. Style**
 > * [Import fonts csss](https://github.com/quan1997ap/angular-app-note/wiki/3.1.-Styles---Import-fonts)
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
 > * [Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
@@ -18,7 +18,7 @@
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
 > * [BEM](https://github.com/quan1997ap/angular-app-note/wiki/3.6.-BEM)
 
-### **4. Regular**
+### **5. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
 > * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
@@ -28,34 +28,34 @@
 > * [Angular Form - Template driven form](https://github.com/quan1997ap/angular-app-note/wiki/4.2-Angular-Form---template-driven-form)
 > * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 
-### **5. JS function**
+### **6. JS function**
 > * [Hoisting-javascript](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Hoisting-javascript)
 > * [var-let-const](https://github.com/quan1997ap/angular-app-note/wiki/5.2-var,-let-v%C3%A0-const)
 > * [Event-loop](https://github.com/quan1997ap/angular-app-note/wiki/5.3-Event-loop)
 
-### **6. RXJS**
+### **7. RXJS**
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
-### **7. PrimeNG bugs + fix**
+### **8. PrimeNG bugs + fix**
 
-### **8. File note**
+### **9. File note**
 
-### **9. Library**
+### **10. Library**
 > * [exceljs](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-exceljs)
 > * [Angular Overlay](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-Overlay)
 > * [Upload File](https://github.com/quan1997ap/angular-app-note/wiki/9.3-Upload-File)
 > * [Highcharts](https://github.com/quan1997ap/angular-app-note/wiki/9.4.-Highcharts)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Ui-lib)
 
-### **10. Test Note**
+### **11. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
 
-### **11. Visual Studio Code**
+### **12. Visual Studio Code**
 > * [Tùy chỉnh](https://github.com/quan1997ap/angular-app-note/wiki/11.1-T%C3%B9y-ch%E1%BB%89nh-Visual-Studio-Code)
 > * [Extendsion](https://github.com/quan1997ap/angular-app-note/wiki/11.2-Visual-studio-code-extension)
 
-### **12. Nginx**
+### **13. Nginx**
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
 
-### **12. Set ENV**
+### **14. Set ENV**
 > * [Software ENV config](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Config)
 
