@@ -5,7 +5,7 @@
 > * [Page Title](https://github.com/quan1997ap/angular-app-note/wiki/1.3.-Components---Title)
 
 ### **2. Directive**
-> * [Tab to next control](Custom tab to next control) 
+> * [Tab to next control](https://github.com/quan1997ap/angular-app-note/wiki/Custom-tab-to-next-control) 
 
 ### **3. Pipe**
 
