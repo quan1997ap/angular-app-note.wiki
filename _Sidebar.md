@@ -59,3 +59,5 @@
 ### **14. Set ENV**
 > * [Software ENV config](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Config)
 
+### **15. Angular Note**
+> * [Encode HttpParams Angular](https://github.com/quan1997ap/angular-app-note/wiki/Encode-HttpParams-Angular)
