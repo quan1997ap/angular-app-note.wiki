@@ -39,13 +39,13 @@ getCountries(data: any) {
 Nếu data truyền quan params có chứa các kí tự đặc biệt : 
 Vd 
 ```
-(gt,createdTime,2022/11/11)|(gt,createdTime,2022/12/11). Có chứa kí tự |
+(gt,createdTime,2022/11/11)|(gt,createdTime,2022/12/11). Có chứa kí tự  "|"
 ```
 
 Nên khi request sẽ bị đổi thành
 
 ```
-(gt,createdTime,2022/11/11)%7C(gt,createdTime,2022/12/11). Kí tự |  => %7C
+(gt,createdTime,2022/11/11)%7C(gt,createdTime,2022/12/11).  Kí tự   "|"  =>  "%7C"
 ```
 
 
