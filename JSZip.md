@@ -51,3 +51,15 @@ import FileSaver from "file-saver";
   }
 
 ```
+
+
+### Nén các file zip vào folder trước khi push
+
+```
+    const zip = new JSZip();
+    zip.folder("txt").file("1.txt", "PMID:29651880\r\nPMID:29303721");
+    zip.folder("txt").file("2.txt", "PMID:29651880\r\nPMID:29303721");
+    zip.generateAsync({ type: "blob" }).then(function (content) {
+      FileSaver.saveAs(content, "download.zip");
+    });
+```
