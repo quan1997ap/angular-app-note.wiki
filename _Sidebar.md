@@ -33,6 +33,7 @@
 > * [var-let-const](https://github.com/quan1997ap/angular-app-note/wiki/5.2-var,-let-v%C3%A0-const)
 > * [Event-loop](https://github.com/quan1997ap/angular-app-note/wiki/5.3-Event-loop)
 > * [Regex](https://github.com/quan1997ap/angular-app-note/wiki/6.4.-Regex)
+> * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
 
 ### **7. RXJS**
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
