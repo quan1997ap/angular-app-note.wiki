@@ -36,6 +36,7 @@
 > * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
 
 ### **7. RXJS**
+> * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
 ### **8. PrimeNG bugs + fix**
 
