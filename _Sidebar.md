@@ -38,6 +38,9 @@
 ### **7. RXJS**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
+> * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/7.4-RXJS-:-Hay-d%C3%B9ng)
+
+
 ### **8. PrimeNG bugs + fix**
 
 ### **9. File note**
