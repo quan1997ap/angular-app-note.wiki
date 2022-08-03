@@ -35,10 +35,11 @@
 > * [Regex](https://github.com/quan1997ap/angular-app-note/wiki/6.4.-Regex)
 > * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
 
-### **7. RXJS**
+### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/7.4-RXJS-:-Hay-d%C3%B9ng)
+> * [Async / Await](https://github.com/quan1997ap/angular-app-note/wiki/Async---Await)
 
 
 ### **8. PrimeNG bugs + fix**
