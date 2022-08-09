@@ -60,6 +60,7 @@
 ### **12. Visual Studio Code**
 > * [Tùy chỉnh](https://github.com/quan1997ap/angular-app-note/wiki/11.1-T%C3%B9y-ch%E1%BB%89nh-Visual-Studio-Code)
 > * [Extendsion](https://github.com/quan1997ap/angular-app-note/wiki/11.2-Visual-studio-code-extension)
+> * [Không nhận gitignore](https://github.com/quan1997ap/angular-app-note/wiki/11.3-Visual-studio-code---Kh%C3%B4ng-nh%E1%BA%ADn-gitignore)
 
 ### **13. Nginx**
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
