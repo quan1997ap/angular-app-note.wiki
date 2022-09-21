@@ -74,3 +74,4 @@
 > * [Encode HttpParams Angular](https://github.com/quan1997ap/angular-app-note/wiki/Encode-HttpParams-Angular)
 > * [Cmd hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/CMD-hay-d%C3%B9ng)
 > * [Cookie HTTPOnly](https://github.com/quan1997ap/angular-app-note/wiki/HTTPOnly,-Secure-v%E1%BB%9Bi-EXPRESS-NODEJS)
+> * [Passing authorization header for images ](https://github.com/quan1997ap/angular-app-note/wiki/Passing-authorization-header-for-images)
