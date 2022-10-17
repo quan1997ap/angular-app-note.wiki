@@ -70,7 +70,7 @@
 ### **14. Set ENV**
 > * [Software ENV config](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Config)
 > * [Software cần dùng](https://github.com/quan1997ap/angular-app-note/wiki/14.2-Ph%E1%BA%A7n-m%E1%BB%81m-th%C3%B4ng-d%E1%BB%A5ng)
-> * [[Angular / Angular-CLI and Node.js?](https://stackoverflow.com/questions/60248452/is-there-a-compatibility-list-for-angular-angular-cli-and-node-js)](https://github.com/quan1997ap/angular-app-note/wiki/Angular---Angular-CLI-and-Node.js)
+> * [Angular-CLI and Node.js](https://github.com/quan1997ap/angular-app-note/wiki/Angular---Angular-CLI-and-Node.js)
 
 ### **15. Angular Note**
 > * [Encode HttpParams Angular](https://github.com/quan1997ap/angular-app-note/wiki/Encode-HttpParams-Angular)
