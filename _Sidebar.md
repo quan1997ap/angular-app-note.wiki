@@ -52,6 +52,7 @@
 > * [Upload File](https://github.com/quan1997ap/angular-app-note/wiki/9.3-Upload-File)
 > * [Highcharts](https://github.com/quan1997ap/angular-app-note/wiki/9.4.-Highcharts)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Ui-lib)
+> * [ace-editor](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Ace-Editor)
 > * [JSZip](https://github.com/quan1997ap/angular-app-note/wiki/JSZip)
 
 ### **11. Test Note**
