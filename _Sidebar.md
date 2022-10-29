@@ -54,6 +54,7 @@
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Ui-lib)
 > * [ace-editor](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Ace-Editor)
 > * [JSZip](https://github.com/quan1997ap/angular-app-note/wiki/JSZip)
+> * [Animation lib](https://github.com/quan1997ap/angular-app-note/wiki/10.-Animation-lib)
 
 ### **11. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
