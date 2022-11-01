@@ -43,7 +43,8 @@
 
 
 ### **8. PrimeNG bugs + fix**
-
+> * [Tree](https://github.com/quan1997ap/angular-app-note/wiki/1.8.2.-Primeng-Tree-checkbox)
+> * [Dialog](https://github.com/quan1997ap/angular-app-note/wiki/1.8.3.-Primeng-Dynamic-Dialog)
 ### **9. File note**
 
 ### **10. Library**
