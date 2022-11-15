@@ -97,7 +97,9 @@ nginx.pid
 ```
 
 ## 6. Nginx logs
+
 Mặc định nếu k config log. Thì sẽ ghi logs vào folder nginx
+
 ![image](https://user-images.githubusercontent.com/38683698/201902999-010d1ca8-be9e-49a8-aec3-699954a5d57f.png)
 
 
