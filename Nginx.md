@@ -95,3 +95,19 @@ access.log
 error.log
 nginx.pid
 ```
+
+## 6. Nginx https
+
+**Bước 1:** Enable SSL
+Nếu cài mặc định sẽ bị lỗi
+
+![image](https://user-images.githubusercontent.com/38683698/201880483-6b2ae83b-bce9-48d2-afd8-4aa1a7d7adb7.png)
+
+**Bước 2:** Update config. Phải run lệnh trong file cài nginx
+
+https://programmerah.com/nginx-error-nginx-emerg-the-ssl-parameter-requires-ngx_http_ssl_module-in-project-api-nginx-conf-41485/
+
+![image](https://user-images.githubusercontent.com/38683698/201880663-d72576ce-6669-4ac8-a53a-220a186432cb.png)
+
+
+
