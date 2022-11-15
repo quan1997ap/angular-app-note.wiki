@@ -96,7 +96,17 @@ error.log
 nginx.pid
 ```
 
-## 6. Nginx https
+## 6. Nginx logs
+Mặc định nếu k config log. Thì sẽ ghi logs vào folder nginx
+![image](https://user-images.githubusercontent.com/38683698/201902999-010d1ca8-be9e-49a8-aec3-699954a5d57f.png)
+
+
+```
+tail -n 20 access.log
+```
+
+
+## 7. Nginx https
 
 **Bước 1:** Enable SSL
 Nếu cài mặc định sẽ bị lỗi
@@ -108,6 +118,9 @@ Nếu cài mặc định sẽ bị lỗi
 https://programmerah.com/nginx-error-nginx-emerg-the-ssl-parameter-requires-ngx_http_ssl_module-in-project-api-nginx-conf-41485/
 
 ![image](https://user-images.githubusercontent.com/38683698/201880663-d72576ce-6669-4ac8-a53a-220a186432cb.png)
+
+![image](https://user-images.githubusercontent.com/38683698/201902676-1c43bf39-aa8a-42df-bc40-e0e60cc39a0b.png)
+
 
 
 
