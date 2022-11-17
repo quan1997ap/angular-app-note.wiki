@@ -10,7 +10,7 @@ nano filename
 
 **Xóa file**
 ```
-rm -r foldername/*
+rm filename
 ```
 
 **Xóa toàn bộ file trong thư mục**
