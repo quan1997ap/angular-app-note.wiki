@@ -124,5 +124,7 @@ https://programmerah.com/nginx-error-nginx-emerg-the-ssl-parameter-requires-ngx_
 ![image](https://user-images.githubusercontent.com/38683698/201902676-1c43bf39-aa8a-42df-bc40-e0e60cc39a0b.png)
 
 
+## 7. Nginx https - for IP address
 
+https://medium.com/junior-dev/how-to-secure-a-private-ip-address-with-https-nginx-ubuntu-ef8374dbfa4e
 
