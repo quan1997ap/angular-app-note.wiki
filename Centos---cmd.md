@@ -1,12 +1,15 @@
 **Tạo file / folder**
 ```
 touch filename
+mkdir foldername
+mkdir folder-parent/foldername
 ```
 
-**Sửa file**
+**Tạo + Sửa file**
 ```
 nano filename
 ```
+
 
 **Xóa file**
 ```
