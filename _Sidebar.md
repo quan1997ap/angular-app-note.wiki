@@ -70,6 +70,7 @@
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
 > * [Content-Security-Policy](https://github.com/quan1997ap/angular-app-note/wiki/Iframe----Content-Security-Policy)
 > * [SVN](https://github.com/quan1997ap/angular-app-note/wiki/13.-SVN)
+> * [CMS - Server](https://github.com/quan1997ap/angular-app-note/wiki/Centos---cmd)
 
 ### **14. Set ENV**
 > * [Software ENV config](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Config)
