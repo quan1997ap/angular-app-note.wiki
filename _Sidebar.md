@@ -84,3 +84,4 @@
 > * [Passing authorization header for images ](https://github.com/quan1997ap/angular-app-note/wiki/Passing-authorization-header-for-images)
 > * [Nested Router](https://github.com/quan1997ap/angular-app-note/wiki/Angular-router)
 > * [Allow-cors](https://github.com/quan1997ap/angular-app-note/wiki/15.5-Allow-cors)
+> * [Video trick](https://github.com/quan1997ap/angular-app-note/wiki/17.-Video-trick)
