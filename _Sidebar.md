@@ -6,7 +6,7 @@
 
 ### **2. Directive**
 > * [Tab to next control](https://github.com/quan1997ap/angular-app-note/wiki/Custom-tab-to-next-control) 
-
+> * [Debouce ngModel change ](https://github.com/quan1997ap/angular-app-note/wiki/Debouce-ngModel-change)
 ### **3. Pipe**
 
 ### **4. Style**
