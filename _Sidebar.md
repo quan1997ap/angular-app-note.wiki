@@ -88,3 +88,6 @@
 > * [Nested Router](https://github.com/quan1997ap/angular-app-note/wiki/Angular-router)
 > * [Allow-cors](https://github.com/quan1997ap/angular-app-note/wiki/15.5-Allow-cors)
 > * [Video trick](https://github.com/quan1997ap/angular-app-note/wiki/17.-Video-trick)
+
+### **16. State-management**
+> * [State-management](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
