@@ -17,6 +17,7 @@
 > * [Dynamic Layout](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
 > * [BEM](https://github.com/quan1997ap/angular-app-note/wiki/3.6.-BEM)
+> * [Spacing](https://github.com/quan1997ap/angular-app-note/wiki/Spacing)
 
 ### **5. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
