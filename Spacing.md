@@ -1,6 +1,9 @@
 ### 1. Lấy screen height
 ![image](https://user-images.githubusercontent.com/38683698/205619344-896f3589-81f2-4347-83a2-af40736c0561.png)
-
+```
+screen.width
+screen.height
+```
 
 ### 2. Lấy viewport width/height
 
