@@ -1,6 +1,9 @@
 Note: Youtube chỉ cho phép hiển thị video qua ifram và chặn không cho phép auto start
+### Lấy video
+![image](https://user-images.githubusercontent.com/38683698/206357245-0c18e7e4-ade7-4fd1-b941-ab9615e46d59.png)
 
-### Start / stop video
+
+### 2. Start / stop video
 Link : http://jsfiddle.net/8R5y6/
 
 **HTML**
@@ -39,7 +42,7 @@ function callPlayer(frame_id, func, args) {
 }
 ```
 
-### Lấy thời gian hiện tại
+### 3. Lấy thời gian hiện tại
 
 Link : https://codepen.io/zavan/pen/PoGQWmG
 
