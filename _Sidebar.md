@@ -8,7 +8,7 @@
 > * [Tab to next control](https://github.com/quan1997ap/angular-app-note/wiki/Custom-tab-to-next-control) 
 > * [Debouce ngModel change ](https://github.com/quan1997ap/angular-app-note/wiki/Debouce-ngModel-change)
 ### **3. Pipe**
-
+> * [Basic pipe](https://github.com/quan1997ap/angular-app-note/wiki/Pipe-with-condition)
 ### **4. Style**
 > * [Import fonts csss](https://github.com/quan1997ap/angular-app-note/wiki/3.1.-Styles---Import-fonts)
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
