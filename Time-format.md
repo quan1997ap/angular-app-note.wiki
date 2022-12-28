@@ -19,3 +19,9 @@ Giờ của Việt Nam là +7 mà giờ UTC là + 0 => khi giờ UTC là 
 ### 3. So sánh GMT vs UTC
 + Chênh lệch thời gian giữa UTC và GMT nằm trong các phân số của giây ( Do cách tính toán khách nhau)
 + Vì vậy, đối với các mục đích chung, cả hai lần được coi là như nhau.
+
+
+### 4.ISO 8601 - Tiêu chuẩn định dạng thời gian
+![image](https://user-images.githubusercontent.com/38683698/209826226-f3ae6d24-3ede-4d8d-bd31-d5832cc9d224.png)
+
+Chú ý: Ngày và giờ được kết nối bằng chữ "T" và được viết. Múi giờ được biểu thị là "+09:00" dưới dạng thời gian chênh lệch so với UTC và trong trường hợp UTC, nó được biểu thị là "Z".
