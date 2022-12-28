@@ -36,7 +36,7 @@
 > * [Event-loop](https://github.com/quan1997ap/angular-app-note/wiki/5.3-Event-loop)
 > * [Regex](https://github.com/quan1997ap/angular-app-note/wiki/6.4.-Regex)
 > * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
-
+> * [Date Time](https://github.com/quan1997ap/angular-app-note/wiki/Time-format)
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
