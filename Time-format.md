@@ -21,7 +21,12 @@ Giờ của Việt Nam là +7 mà giờ UTC là + 0 => khi giờ UTC là 
 + Vì vậy, đối với các mục đích chung, cả hai lần được coi là như nhau.
 
 
-### 4.ISO 8601 - Tiêu chuẩn định dạng thời gian
+### 4. ISO 8601 - Tiêu chuẩn định dạng thời gian
 ![image](https://user-images.githubusercontent.com/38683698/209826226-f3ae6d24-3ede-4d8d-bd31-d5832cc9d224.png)
 
 Chú ý: Ngày và giờ được kết nối bằng chữ "T" và được viết. Múi giờ được biểu thị là "+09:00" dưới dạng thời gian chênh lệch so với UTC và trong trường hợp UTC, nó được biểu thị là "Z".
+
+VD: https://dencode.com/en/date/iso8601
+```
+2022-12-27T06:59:18.000Z [ISO 8601] = 2022-12-27T13:59:18+07:00 [UTC]
+```
