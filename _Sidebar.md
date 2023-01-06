@@ -15,7 +15,7 @@
 > * [Class-binding and Style-binding](https://github.com/quan1997ap/angular-app-note/wiki/3.3.-Class-binding--and--Style-binding)
 > * [Set HEIGHT, get HEIGHT](https://github.com/quan1997ap/angular-app-note/wiki/3.4.-Set-HEIGHT,-get-HEIGHT)
 > * [Dynamic Layout](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
-> * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.5.-Dynamic-Layout)
+> * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
 > * [BEM](https://github.com/quan1997ap/angular-app-note/wiki/3.6.-BEM)
 > * [Spacing](https://github.com/quan1997ap/angular-app-note/wiki/Spacing)
 
@@ -37,6 +37,7 @@
 > * [Regex](https://github.com/quan1997ap/angular-app-note/wiki/6.4.-Regex)
 > * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
 > * [Date Time](https://github.com/quan1997ap/angular-app-note/wiki/Time-format)
+
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
