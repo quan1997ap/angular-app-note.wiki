@@ -3,6 +3,7 @@
 > * [Breadcrumbs](https://github.com/quan1997ap/angular-app-note/wiki/1.1.-Component---Breadcrumbs)
 > * [Scroll Spy](https://github.com/quan1997ap/angular-app-note/wiki/1.2.-Component----Scrollspy)
 > * [Page Title](https://github.com/quan1997ap/angular-app-note/wiki/1.3.-Components---Title)
+> * [Captcha no-network](https://github.com/quan1997ap/angular-app-note/wiki/Captcha-no-network)
 
 ### **2. Directive**
 > * [Tab to next control](https://github.com/quan1997ap/angular-app-note/wiki/Custom-tab-to-next-control) 
