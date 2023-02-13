@@ -42,6 +42,8 @@
 > * [Date Time](https://github.com/quan1997ap/angular-app-note/wiki/Time-format)
 > * [Propagation](https://github.com/quan1997ap/angular-app-note/wiki/Propagation---Lan-truy%E1%BB%81n-s%E1%BB%B1-ki%E1%BB%87n)
 > * [Shallow clone vs Deep clone](https://github.com/quan1997ap/angular-app-note/wiki/Shallow-clone-vs-Deep-clone)
+> * [Call-bind-apply](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Call,-bind,-apply)
+
 
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
