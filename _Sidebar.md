@@ -40,6 +40,7 @@
 > * [Regex](https://github.com/quan1997ap/angular-app-note/wiki/6.4.-Regex)
 > * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
 > * [Date Time](https://github.com/quan1997ap/angular-app-note/wiki/Time-format)
+> * [Propagation](https://github.com/quan1997ap/angular-app-note/wiki/Propagation---Lan-truy%E1%BB%81n-s%E1%BB%B1-ki%E1%BB%87n)
 
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
