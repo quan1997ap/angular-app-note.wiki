@@ -30,10 +30,9 @@
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
 > * [Angular Form - Reactive Form](https://github.com/quan1997ap/angular-app-note/wiki/4.-Angular-Form)
 > * [Angular Form - Template driven form](https://github.com/quan1997ap/angular-app-note/wiki/4.2-Angular-Form---template-driven-form)
-> * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 > * [CanActivate & Resolve](https://github.com/quan1997ap/angular-app-note/wiki/CanActivate-and-Resolver)
 
-### **6. JS function**
+### **6. JS/TS function**
 > * [Hoisting-javascript](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Hoisting-javascript)
 > * [var-let-const](https://github.com/quan1997ap/angular-app-note/wiki/5.2-var,-let-v%C3%A0-const)
 > * [Event-loop](https://github.com/quan1997ap/angular-app-note/wiki/5.3-Event-loop)
@@ -43,7 +42,7 @@
 > * [Propagation](https://github.com/quan1997ap/angular-app-note/wiki/Propagation---Lan-truy%E1%BB%81n-s%E1%BB%B1-ki%E1%BB%87n)
 > * [Shallow clone vs Deep clone](https://github.com/quan1997ap/angular-app-note/wiki/Shallow-clone-vs-Deep-clone)
 > * [Call-bind-apply](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Call,-bind,-apply)
-
+> * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
