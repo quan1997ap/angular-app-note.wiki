@@ -24,7 +24,6 @@
 
 ### **5. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
-> * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
 > * [change detection](https://github.com/quan1997ap/angular-app-note/wiki/4.3-Change-detection)
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
@@ -43,6 +42,8 @@
 > * [Shallow clone vs Deep clone](https://github.com/quan1997ap/angular-app-note/wiki/Shallow-clone-vs-Deep-clone)
 > * [Call-bind-apply](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Call,-bind,-apply)
 > * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
+> * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
+
 
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
