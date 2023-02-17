@@ -31,7 +31,12 @@ VD: https://dencode.com/en/date/iso8601
 2022-12-27T06:59:18.000Z [ISO 8601] = 2022-12-27T13:59:18+07:00 [UTC]
 ```
 
-### 4. Dùng gì và dùng như nào
+### 5. RFC 3339 - Tiêu chuẩn định dạng thời gian
+```
+2019-10-12T07:20:50.52Z
+```
+
+### 6. Dùng gì và dùng như nào
 Câu hỏi? 
 
 ```
