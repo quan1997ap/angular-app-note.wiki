@@ -32,8 +32,15 @@ VD: https://dencode.com/en/date/iso8601
 ```
 
 ### 4. Dùng gì và dùng như nào
+Câu hỏi? 
 
-Lí tưởng nhất là luôn đính kèm timezone (tz chứ không phải offset nhé, mình sẽ nói ở phía sau) với datetime trong tất cả các bước:
+```
+Trên MySQL thì start_date và end_date của record là 2023-02-10 và 2023-02-14 
+Nhưng khi API (NodeJS) response là 2023-02-09 17:00 và 2023-02-13 17:00 (UTC + 7)
+Vì response như v nên khi lấy dữ liệu đi gọi API khác thì request body là 2023-02-09 và 2023-02-13 🙁
+```
+
+**Lí tưởng nhất** là luôn đính kèm timezone (tz chứ không phải offset nhé, mình sẽ nói ở phía sau) với datetime trong tất cả các bước:
 
 - khởi tạo: dùng Date object + Intl api
 - truyền dẫn: dùng iso8601/rfc3339 + tz
