@@ -31,9 +31,41 @@ VD: https://dencode.com/en/date/iso8601
 2022-12-27T06:59:18.000Z [ISO 8601] = 2022-12-27T13:59:18+07:00 [UTC]
 ```
 
+
+
 ### 5. RFC 3339 - Tiêu chuẩn định dạng thời gian
+
+https://medium.easyread.co/understanding-about-rfc-3339-for-datetime-formatting-in-software-engineering-940aa5d5f68a
+
+**Chú ý:** 
++ Đặt kí tự **Z** trong datetime nghĩa là timezone = UTC+0 ( Zulu timezone ) nó tương đương với việc viết +00:00 trong RFC 3339`
++ RFC 3339 dựa trên format của ISO 8601. Điểm khác biệt là RFC cho phép thay thế "T" = khoảng trắng
+
+**VD1: VD về việc đặt timezone** 
 ```
+2019-10-12T07:20:50.52Z      (UTC+0) = 2019-10-12T07:20:50.52+00:00 (UTC+0)
+2019-10-12T14:20:50.52+07:00 (UTC+7)
+2019-10-12T03:20:50.52-04:00 (UTC-4)
+```
+
+**VD2: Convert**
+```
+#This is our datetime stored in DB
 2019-10-12T07:20:50.52Z
+
+#This is how it should be converted to UTC+7
+2019-10-12T14:20:50.52+07:00
+```
+
+So sánh ISO 8601 với  RFC 3339 
+- ISO 8601 uses the “T” character to separate the date and time. In RFC 3339, you can replace the “T” character with only using space.
+
+```
+# This is acceptable in ISO 8601 and RFC 3339 (with T)
+2019-10-12T07:20:50.52Z
+
+# This is only accepted in RFC 3339 (without T)
+2019-10-12 07:20:50.52Z
 ```
 
 ### 6. Dùng gì và dùng như nào
