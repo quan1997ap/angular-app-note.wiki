@@ -47,7 +47,8 @@ Vì response như v nên khi lấy dữ liệu đi gọi API khác thì request 
 - lưu trữ: dùng datatype datetime with tz hoặc tương đương.
 
 Thiếu tz hay offset sẽ buộc parser phải fallback về local tz và dẫn đến sai lệch, như trường hợp của bạn theo suy đoán thì date 2023-02-10T00:00:00 được lấy ra ở UTC+7 (tz của server?) và trả về ở UTC -> lùi 7 tiếng, format của response có vẻ không có tz indicator nên client tự động ép local tz của browser là UTC+7 vào -> bạn có giá trị sai là 2023-02-09T17:00:00+07:00.
-Offset hay Timezone ?
+
+**Offset hay Timezone ?**
 
 Thường thì chỉ cần có offset là đủ nếu người dùng đến từ 1 múi giờ cố định như vn. Tuy nhiên nếu người dùng đến từ các nước có đổi giờ DST thì lại khác. Ví dụ ở tz Europe/Paris, mùa hè là UTC+2 nhưng mùa đông lại là UTC+1, giả sử người dùng hẹn giờ gửi report vào 2023-10-29T00:00:00+02:00 (giờ mùa hè) và hẹn gửi nhắc lại sau đó 1 ngày, nếu phía server không có thông tin về tz mà chỉ dùng offset +02:00 để lên lịch thì cái nhắc lại sẽ được gửi vào 2023-10-30T00:00:00+02:00, tức 2023-10-29T23:00:00:00+01:00, sớm hơn 1 tiếng so với yêu cầu do rạng sáng ngày 29 đổi sang giờ mùa đông. Cho nên ở trường hợp này tz quan trọng hơn offset. Lưu ý là định dạng iso8601 / rfc 3339 chỉ có offset mà không có tz, nếu muốn đính kèm thì phải để bên ngoài hoặc chế format như cách java làm (2023-02-10T12:34:56+01:00[Europe/Paris])
 Thống nhất dùng UTC / unix timestamp cho tất cả các bên ?
