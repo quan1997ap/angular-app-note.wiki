@@ -1,0 +1,27 @@
+**1. forkJoin()**
+- forkJoin() chỉ emit khi các children Observables complete. Nếu như 1 trong số các children Observables không complete, forkJoin() sẽ không bao giờ emit.
+- forkJoin() sẽ throw error khi 1 trong các children Observables throw error, và giá trị của các children Observables đã complete khác sẽ bị nuốt mất nếu như các bạn không xử lý error hợp lý.
+
+**2. combineLatest()**
+- Qua ví dụ, các bạn cũng có thể thấy là combineLatest(), sau lần emit đầu tiên của các children Observables, thì sẽ emit giá trị mới nhất của child Observable đang emit + giá trị gần nhất của các children Observables đã emit.
+- Cũng qua ví dụ, các bạn có thể thấy là Observable thứ 2 {2} (interval(1000)) bị nuốt mất 2 giá trị đầu tiên là 0 và 1 vì {2} đã emit với tần suất nhanh hơn là Observable có khoảng thời gian lâu nhất {3}. Đây là điều các bạn cần lưu ý để có thể tránh hiện tượng racing condition.
+- combineLatest() sẽ complete khi tất cả children Observables complete.
+- combineLatest() sẽ không bao giờ complete nếu như 1 trong số các children Observables không bao giờ complete.
+- combineLatest() sẽ throw error nếu như 1 trong số các children Observables throw error và giá trị của các children Observables đã emit khác sẽ bị nuốt (behavior này giống với forkJoin())
+
+**3.zip()**
+
+**4.concat()**
+- concat() sẽ hoạt động tương tự cho LẦN LƯỢT từng children Observables cho đến khi không còn Observable nào thì concat() sẽ complete.
+- Nếu 1 Observables  error, concat() sẽ error ngay lặp tức và chuỗi Observable phía sau sẽ bị bỏ qua.
+- Concat có tính thứ tự, đợi cái trước xong mới bắt đầu cái tiếp theo
+
+**5.merge()**
+![image](https://user-images.githubusercontent.com/38683698/220059587-d1663385-aebc-4b1c-82ac-f14cf3d30b12.png)
+- Ở đây, merge() emit luôn 1,2,3 rồi mới tới 4,5,6 và không hề quan tâm đến thứ tự mà các children Observables này được truyền vào
+- merge() sẽ subscribe vào tất cả (phụ thuộc vào tham số concurrent nếu được truyền vào) các children Observables và sẽ:
+- emit giá trị mà bất cứ Observable nào emit.
+- throw error nếu 1 trong children Observables throw error
+- complete khi và chỉ khi tất cả children Observables complete.
+
+
