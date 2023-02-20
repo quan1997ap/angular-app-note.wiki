@@ -21,7 +21,7 @@ https://dammecode.wordpress.com/2020/06/24/behaviorsubject-replaysubject-va-asyn
 ```
 
 
-**2. BehaviorSubject**: subscriber sẽ nhận được giá trị cuối cùng mà Subject emit khi nó bắt đầu subscribe.
+**2. BehaviorSubject**: subscriber sẽ nhận được giá trị cuối cùng mà Subject emit khi nó bắt đầu subscribe. ( hay dùng BehaviorSubject để chia sẻ thông tin user hiện tại đang đăng nhập hệ thống cho các component khác nhau trong Angular chẳng hạn. )
 
 - VD: Subscriber chỉ lấy được 2 giá trị trong khi Subject emit tới 3 giá trị, tức là chỉ giá trị cuối trước khi subscribe được lưu lại và emit cho subscriber.
 
