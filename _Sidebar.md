@@ -50,7 +50,7 @@
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/7.4-RXJS-:-Hay-d%C3%B9ng)
 > * [Async / Await](https://github.com/quan1997ap/angular-app-note/wiki/Async---Await)
-
+> * [BehaviorSubject/ReplaySubject/AsyncSubject](https://github.com/quan1997ap/angular-app-note/wiki/Subject---BehaviorSubject---ReplaySubject---AsyncSubject)
 
 ### **8. PrimeNG bugs + fix**
 > * [Tree](https://github.com/quan1997ap/angular-app-note/wiki/1.8.2.-Primeng-Tree-checkbox)
