@@ -1,6 +1,7 @@
 # Danh mục
 ### ***. Other**
 > * [Ghi chú](https://github.com/quan1997ap/angular-app-note/wiki/T%C3%A0i-li%E1%BB%87u-hay)
+
 ### **1. Component**
 > * [Breadcrumbs](https://github.com/quan1997ap/angular-app-note/wiki/1.1.-Component---Breadcrumbs)
 > * [Scroll Spy](https://github.com/quan1997ap/angular-app-note/wiki/1.2.-Component----Scrollspy)
@@ -10,8 +11,10 @@
 ### **2. Directive**
 > * [Tab to next control](https://github.com/quan1997ap/angular-app-note/wiki/Custom-tab-to-next-control) 
 > * [Debouce ngModel change ](https://github.com/quan1997ap/angular-app-note/wiki/Debouce-ngModel-change)
+
 ### **3. Pipe**
 > * [Basic pipe](https://github.com/quan1997ap/angular-app-note/wiki/Pipe-with-condition)
+
 ### **4. Style**
 > * [Import fonts csss](https://github.com/quan1997ap/angular-app-note/wiki/3.1.-Styles---Import-fonts)
 > * [Basic animation](https://github.com/quan1997ap/angular-app-note/wiki/3.2.-Style---animation)
@@ -44,13 +47,12 @@
 > * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 > * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
 
-
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/7.4-RXJS-:-Hay-d%C3%B9ng)
 > * [Async / Await](https://github.com/quan1997ap/angular-app-note/wiki/Async---Await)
-> * [BehaviorSubject/ReplaySubject/AsyncSubject](https://github.com/quan1997ap/angular-app-note/wiki/Subject---BehaviorSubject---ReplaySubject---AsyncSubject)
+> * [BehaviorSubject / ReplaySubject / AsyncSubject](https://github.com/quan1997ap/angular-app-note/wiki/Subject---BehaviorSubject---ReplaySubject---AsyncSubject)
 
 ### **8. PrimeNG bugs + fix**
 > * [Tree](https://github.com/quan1997ap/angular-app-note/wiki/1.8.2.-Primeng-Tree-checkbox)
