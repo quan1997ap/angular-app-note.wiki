@@ -74,7 +74,7 @@
 > * [Angular-gridster2](https://github.com/quan1997ap/angular-app-note/wiki/10.7-angular-gridster2)
 > * [Multilang-Angular](https://github.com/quan1997ap/angular-app-note/wiki/Multilang-Angular) 
 > * [Mat table](https://github.com/quan1997ap/angular-app-note/wiki/Mat-table)
-> * [ng-select]()
+> * [ng-select](https://github.com/quan1997ap/angular-app-note/wiki/Ng-select)
 
 ### **11. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
