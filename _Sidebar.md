@@ -108,5 +108,8 @@
 ### **16. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
 
-### **Câu hỏi hay. State-management**
+### **16. State-management**
+> * [Optimize Angular bundle size](https://github.com/quan1997ap/angular-app-note/wiki/Optimize-Angular-bundle-size)
+
+### **17. Câu hỏi hay. State-management**
 > * [Phỏng vấn](https://github.com/quan1997ap/angular-app-note/wiki/C%C3%A2u-h%E1%BB%8Fi-ph%E1%BB%8Fng-v%E1%BA%A5n)
