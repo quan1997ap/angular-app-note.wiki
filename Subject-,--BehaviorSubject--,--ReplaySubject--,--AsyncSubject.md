@@ -76,7 +76,9 @@ https://dammecode.wordpress.com/2020/06/24/behaviorsubject-replaysubject-va-asyn
 ```
 
 **4. AsyncSubject**: Chỉ emit giá trị cuối cùng trước lúc gọi hàm complete();
+
 **VD:** Chỉ có duy nhất 1 giá trị cuối cùng trước lúc gọi hàm complete() được nhận bởi Subscriber, dù cho Subject đã emit tới 4 lần.
+
 ```
     import * as Rx from "rxjs";
 
