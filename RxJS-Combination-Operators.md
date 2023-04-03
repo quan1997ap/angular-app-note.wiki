@@ -17,7 +17,9 @@
 - Concat có tính thứ tự, đợi cái trước xong mới bắt đầu cái tiếp theo
 
 **5.merge()**
+
 ![image](https://user-images.githubusercontent.com/38683698/220059587-d1663385-aebc-4b1c-82ac-f14cf3d30b12.png)
+
 - Ở đây, merge() emit luôn 1,2,3 rồi mới tới 4,5,6 và không hề quan tâm đến thứ tự mà các children Observables này được truyền vào
 - merge() sẽ subscribe vào tất cả (phụ thuộc vào tham số concurrent nếu được truyền vào) các children Observables và sẽ:
 - emit giá trị mà bất cứ Observable nào emit.
