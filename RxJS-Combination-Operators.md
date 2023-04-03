@@ -28,9 +28,11 @@
 
 
 **6. MergeMap**
+
 mergeMap cho phép những lần thực thi của [executor](https://viblo.asia/p/rxjs-va-reactive-programming-chi-tiet-ve-y-nghia-va-cach-hoat-dong-RnB5pMkrKPG#_22-cac-thuat-ngu-trong-rxjs-3) của observable đích mỗi khi observable đích được subscribe(bởi mergeMap) được chạy song song với nhau.
 
-_VD:_
+**VD:** _timer(2000) is API call_
+
 ```
 import { fromEvent, timer } from "rxjs";
 import { mergeMap } from "rxjs/operators";
@@ -54,4 +56,28 @@ Khi user click vào trình duyệt, observable được tạo từ: fromEvent(do
 **8. switchMap**
 
 Giống với mergeMap, switchMap sẽ subscribe observable đích mỗi khi nó nhận được các gói data từ observable gốc. Tuy nhiên, trước khi nó subscribe observable đích, nó sẽ cancel lần thực thi cuối của executor của observable đích(nếu có).
+
+**VD:** _timer(2000) is API call_
+
+```
+import { fromEvent, timer } from "rxjs";
+import { switchMap } from "rxjs/operators";
+
+fromEvent(document, "click")
+  .pipe(switchMap(_ => timer(2000)))
+  .subscribe(() => {
+    console.log("data");
+  });
+```
+
+Giải thích ví dụ:
+
+Khi user click vào trình duyệt, observable được tạo từ: fromEvent(document, "click") sẽ emit ra một gói data _(các bạn có thể xóa _ nếu không dùng). 
+
+Và ngay khi switchMap nhận được _, nó sẽ kiểm tra xem timer(2000) đã được subscribe bới switchMap trước đó hay chưa. 
+
+Nếu timer(2000) đã được subscribe hoặc lần thực thi cuối của executor của timer(2000) vẫn chưa hoàn thành thì switchMap sẽ cancel việc thực thi của executor của timer(2000) ở lần subscribe cuối. Sau đó, nó sẽ subscribe observable timer(2000).
+
+Nếu các bạn click vào trình duyệt 3 lần cùng lúc với nhau thì sau 2s, console của trình duyệt trong ví dụ này sẽ chỉ in ra 1 string "data" mà thôi(vì switchMap chỉ cho phép lần thực thi mới nhất của executor của timer(2000) được chạy).
+
 
