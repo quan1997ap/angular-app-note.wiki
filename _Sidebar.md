@@ -36,7 +36,7 @@
 
 ### **6. JS/TS function**
 > * [Hoisting-javascript](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Hoisting-javascript)
-> * [var-let-const](https://github.com/quan1997ap/angular-app-note/wiki/5.2-var,-let-v%C3%A0-const)
+> * [var-let-const](https://github.com/quan1997ap/angular-app-note/wiki/5.2-var,-let-v%C3%A0-const---C%C3%A1c-primitive-value)
 > * [Event-loop](https://github.com/quan1997ap/angular-app-note/wiki/5.3-Event-loop)
 > * [Regex](https://github.com/quan1997ap/angular-app-note/wiki/6.4.-Regex)
 > * [Regex detail](https://github.com/quan1997ap/angular-app-note/wiki/6.4.1-Regex-demo)
