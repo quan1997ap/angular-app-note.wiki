@@ -28,7 +28,7 @@
 ### **5. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
-> * [change detection](https://github.com/quan1997ap/angular-app-note/wiki/4.3-Change-detection)
+> * [Change detection](https://github.com/quan1997ap/angular-app-note/wiki/4.3-Change-detection)
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
 > * [Angular Form - Reactive Form](https://github.com/quan1997ap/angular-app-note/wiki/4.-Angular-Form)
 > * [Angular Form - Template driven form](https://github.com/quan1997ap/angular-app-note/wiki/4.2-Angular-Form---template-driven-form)
