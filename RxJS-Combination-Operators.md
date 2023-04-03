@@ -29,6 +29,8 @@
 
 **6. MergeMap**
 
+Link: https://viblo.asia/p/su-khac-biet-giua-mergemap-va-switchmap-trong-rxjs-L4x5xaAwKBM
+
 mergeMap cho phép những lần thực thi của [executor](https://viblo.asia/p/rxjs-va-reactive-programming-chi-tiet-ve-y-nghia-va-cach-hoat-dong-RnB5pMkrKPG#_22-cac-thuat-ngu-trong-rxjs-3) của observable đích mỗi khi observable đích được subscribe(bởi mergeMap) được chạy song song với nhau.
 
 **VD:** _timer(2000) is API call_
