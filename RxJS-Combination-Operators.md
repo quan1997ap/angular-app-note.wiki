@@ -27,3 +27,31 @@
 - complete khi và chỉ khi tất cả children Observables complete.
 
 
+**6. MergeMap**
+mergeMap cho phép những lần thực thi của [executor](https://viblo.asia/p/rxjs-va-reactive-programming-chi-tiet-ve-y-nghia-va-cach-hoat-dong-RnB5pMkrKPG#_22-cac-thuat-ngu-trong-rxjs-3) của observable đích mỗi khi observable đích được subscribe(bởi mergeMap) được chạy song song với nhau.
+
+_VD:_
+```
+import { fromEvent, timer } from "rxjs";
+import { mergeMap } from "rxjs/operators";
+
+fromEvent(document, "click")
+  .pipe(mergeMap(_ => timer(2000)))
+  .subscribe(() => {
+    console.log("data");
+  });
+```
+
+**Giải thích ví dụ:**
+
+Tạo một observable từ event click của document, observable này sẽ emit ra một gói data chứa thông tin của event click của document mỗi khi người dụng click vào trình duyệt.
+
+Khi user click vào trình duyệt, observable được tạo từ: fromEvent(document, "click") sẽ emit ra một gói data _(các bạn có thể xóa _ nếu không dùng). và ngay khi mergeMap nhận được _, nó sẽ tự động subscribe observable timer(2000).
+
+Điều thú vị về mergeMap đó là nó cho phép executor của observable đích được chạy song song. Nếu các bạn click vào trình duyệt 3 lần cùng lúc với nhau thì sau 2s, console của trình duyệt sẽ in ra 3 string "data".
+
+
+**8. switchMap**
+
+Giống với mergeMap, switchMap sẽ subscribe observable đích mỗi khi nó nhận được các gói data từ observable gốc. Tuy nhiên, trước khi nó subscribe observable đích, nó sẽ cancel lần thực thi cuối của executor của observable đích(nếu có).
+
