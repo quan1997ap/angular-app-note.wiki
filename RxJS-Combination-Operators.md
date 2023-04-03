@@ -83,3 +83,30 @@ Nếu timer(2000) đã được subscribe hoặc lần thực thi cuối của e
 Nếu các bạn click vào trình duyệt 3 lần cùng lúc với nhau thì sau 2s, console của trình duyệt trong ví dụ này sẽ chỉ in ra 1 string "data" mà thôi(vì switchMap chỉ cho phép lần thực thi mới nhất của executor của timer(2000) được chạy).
 
 
+**6+7: So sanh Switchmap vs Merge map**
+```
+import { fromEvent, timer, of } from "rxjs";
+import { mergeMap,switchMap, delay, tap, map } from "rxjs/operators";
+/**
+  click web view xem chi tiet
+  Cac API chay song song, bat dong bo. Ket qua tra ve theo thu tu cua api
+*/
+
+let time = 10;
+fromEvent(document, "click")
+  .pipe(
+    tap( () => { time = time - 3; console.log(time); } ),
+    mergeMap(
+      (data) => of(time).pipe(
+        delay(time * 1000),
+        map( (time) => { return time} )
+      )
+    )
+  )
+  .subscribe((data) => {
+    console.log("data", data);
+});
+
+```
+
+
