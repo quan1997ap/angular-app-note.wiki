@@ -5,6 +5,8 @@ Deep clone: Tạo một bản sao mới với một tham chiếu mới\
 const obj = { ... };
 ```
 **Shallow copy**
+In JavaScript, standard built-in object-copy operations ([spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax), [Array.prototype.concat()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat), [Array.prototype.slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice), [Array.from()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from), [Object.assign()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign), and [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create)) do not create deep copies (instead, they create shallow copies).
+
 ```
 const shallow = obj;
 ```
@@ -14,9 +16,9 @@ const shallow = obj;
 // Using JSON.parse & JSON.stringify
 JSON.parse(JSON.stringify(obj));
 
-// Using Object.assign
+// Using Object.assign. Chi deep copy level dau tien cua object
 const deep = Object.assign({}, obj);
 
-// Using object spread
+// Using object spread.  Chi deep copy level dau tien cua object
 const deep = { ...obj };
 ```
