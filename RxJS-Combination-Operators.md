@@ -84,6 +84,7 @@ Nếu các bạn click vào trình duyệt 3 lần cùng lúc với nhau thì sa
 
 
 **6+7: So sanh Switchmap vs Merge map**
+
 ```
 import { fromEvent, timer, of } from "rxjs";
 import { mergeMap,switchMap, delay, tap, map } from "rxjs/operators";
@@ -100,6 +101,39 @@ fromEvent(document, "click")
       (data) => of(time).pipe(
         delay(time * 1000),
         map( (time) => { return time} )
+      )
+    )
+  )
+  .subscribe((data) => {
+    console.log("data", data);
+});
+
+```
+
+**8. Concat map**
+
+Cac request thuc hien tuan tu, cai truoc complete thi cai sau moi bat dau
+
+```
+import { fromEvent, timer, of } from "rxjs";
+import { concatMap,  mergeMap,switchMap, delay, tap, map } from "rxjs/operators";
+/**
+  click web view xem chi tiet
+  Cac API chay song song, bat dong bo. Ket qua tra ve theo thu tu cua api
+*/
+
+let time = 18;
+fromEvent(document, "click")
+  .pipe(
+    tap( () => { 
+      time = time - 5; 
+      console.log('click', time); 
+    }),
+    map( () => time ),
+    concatMap(
+      (data) => of(data).pipe(
+        tap( () => { console.log( data); } ),
+        delay(time * 1000)
       )
     )
   )
