@@ -52,7 +52,7 @@
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
 > * [Hay dùng](https://github.com/quan1997ap/angular-app-note/wiki/7.4-RXJS-:-Hay-d%C3%B9ng)
 > * [Async / Await](https://github.com/quan1997ap/angular-app-note/wiki/Async---Await)
-> * [BehaviorSubject / ReplaySubject / AsyncSubject](https://github.com/quan1997ap/angular-app-note/wiki/Subject---BehaviorSubject---ReplaySubject---AsyncSubject)
+> * [BehaviorSubject / ReplaySubject / AsyncSubject](https://github.com/quan1997ap/angular-app-note/wiki/Subject-,--BehaviorSubject--,--ReplaySubject--,--AsyncSubject)
 > * [RxJS-Combination-Operators](https://github.com/quan1997ap/angular-app-note/wiki/RxJS-Combination-Operators)
 
 ### **8. PrimeNG bugs + fix**
