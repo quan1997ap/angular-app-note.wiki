@@ -17,3 +17,10 @@
 * Sau đó Angular Provider sẽ nhúng các dependency vào các module consumer tương ứng.
 
 * Consumer sẽ khởi tạo các đối tượng Dependency thông qua constructor.
+
+## providedIn
+@Injectable({     providedIn: "root"    })
+
+Tuonng duong voi viec khai bao service (DI) o app.module.ts
+
+
