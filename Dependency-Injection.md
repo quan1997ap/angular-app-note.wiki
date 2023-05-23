@@ -21,9 +21,13 @@ https://blog.angular-university.io/angular-dependency-injection/
 * Consumer sẽ khởi tạo các đối tượng Dependency thông qua constructor.
 
 ## providedIn
-@Injectable({     providedIn: "root"    })
-
-Tuonng duong voi viec khai bao service (DI) o app.module.ts
+```
+@[Injectable](https://angular.io/api/core/Injectable)({
+  // declares that this service should be created
+  // by the root application injector.
+  providedIn: 'root',
+})
+```
 
 The @[Injectable](https://angular.io/api/core/Injectable)() decorator specifies that Angular can use this class in the DI system. 
 The metadata, providedIn: 'root', means that the HeroService is visible throughout the application.
