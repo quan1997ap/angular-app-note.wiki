@@ -1,3 +1,5 @@
+https://blog.angular-university.io/angular-dependency-injection/
+
 ## Có 5 thành phần chính trong Angular Dependency Injection Framework
 
    * Consumer : nơi mà nhúng service vào. Trong ví dụ của chúng ta là AppComponent
@@ -24,3 +26,19 @@
 Tuonng duong voi viec khai bao service (DI) o app.module.ts
 
 
+## Y nghia
+```
+@Injectable()
+export class CoursesService() {
+
+   http: HttpClient;
+
+   constructor(http: HttpClient) {
+     this.http = http;
+   }
+...
+}
+```
+
+This class simply does not know how to create its http dependency.
+This new version of the class simply receives all the dependencies that it needs as input arguments in the constructor, and that's it!
