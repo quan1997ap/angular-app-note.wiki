@@ -105,7 +105,7 @@
 > * [Video trick](https://github.com/quan1997ap/angular-app-note/wiki/17.-Video-trick)
 > * [Video Youtube](https://github.com/quan1997ap/angular-app-note/wiki/Iframe-youtube-API)
 > * [Skip Angular HTTP interceptor](https://github.com/quan1997ap/angular-app-note/wiki/Skip-an-Angular-HTTP-interceptor%3F)
-
+> * [Dependency-Injection](https://github.com/quan1997ap/angular-app-note/wiki/Dependency-Injection)
 ### **16. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
 
