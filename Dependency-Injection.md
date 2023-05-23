@@ -1,5 +1,7 @@
 https://blog.angular-university.io/angular-dependency-injection/
 
+https://angular8.hashnode.dev/dependency-injection-trong-angular-bai-3-provider
+
 ## Có 5 thành phần chính trong Angular Dependency Injection Framework
 
    * Consumer : nơi mà nhúng service vào. Trong ví dụ của chúng ta là AppComponent
