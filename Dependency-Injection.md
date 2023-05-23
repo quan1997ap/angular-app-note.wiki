@@ -24,6 +24,7 @@ https://blog.angular-university.io/angular-dependency-injection/
 @Injectable({     providedIn: "root"    })
 
 Tuonng duong voi viec khai bao service (DI) o app.module.ts
+
 The @[Injectable](https://angular.io/api/core/Injectable)() decorator specifies that Angular can use this class in the DI system. 
 The metadata, providedIn: 'root', means that the HeroService is visible throughout the application.
 
