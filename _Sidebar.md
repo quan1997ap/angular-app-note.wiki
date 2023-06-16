@@ -46,7 +46,7 @@
 > * [Call-bind-apply](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Call,-bind,-apply)
 > * [Type, Class, Interface](https://github.com/quan1997ap/angular-app-note/wiki/4.5-Class,-Type,-Interface)
 > * [DataType](https://github.com/quan1997ap/angular-app-note/wiki/4.2-DataType)
-
+> * [“exports” và “module.exports”](https://github.com/quan1997ap/angular-app-note/wiki/%E2%80%9Cexports%E2%80%9D-v%C3%A0-%E2%80%9Cmodule.exports%E2%80%9D)
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
