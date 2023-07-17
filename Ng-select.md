@@ -131,3 +131,24 @@ https://github.com/ng-select/ng-select/blob/master/src/demo/app/examples/templat
     </ng-template>
 </ng-select>
 ```
+
+### Limit the number of items displayed
+```
+<ng-select
+    [items]="days"
+    [multiple]="true"
+    bindLabel="name"
+    bindValue="order"
+    placeholder="Select days"
+    [(ngModel)]="selectedDays">
+    <ng-template ng-multi-label-tmp let-items="items" let-clear="clear">
+        <div class="ng-value" *ngFor="let item of items | slice:0:4">
+            <span class="ng-value-label">{{item.name}}</span>
+            <span class="ng-value-icon right" (click)="clear(item)" aria-hidden="true">×</span>
+        </div>
+        <div class="ng-value" *ngIf="items.length > 4">
+            <span class="ng-value-label">{{items.length - 4}} more...</span>
+        </div>
+    </ng-template>
+</ng-select>
+```
