@@ -84,6 +84,8 @@ export class AppComponent {
 
 ## 2. Custom template
 https://github.com/ng-select/ng-select/blob/master/src/demo/app/examples/template-display-example/template-display-example.component.html
+
+### Template option
 ```
 <ng-select
     [multiple]="true"
@@ -107,6 +109,25 @@ https://github.com/ng-select/ng-select/blob/master/src/demo/app/examples/templat
         <div class="ng-option disabled">
             Fetching data for "{{searchTerm}}"
         </div>
+    </ng-template>
+</ng-select>
+```
+
+### Template header-footer
+```
+<ng-select
+    [multiple]="true"
+    [items]="people"
+    [(ngModel)]="selectedPeople"
+    placeholder="Select people"
+    bindLabel="name"
+    bindValue="name">
+    <ng-template ng-header-tmp>
+        <button (click)="selectAll()" class="btn btn-sm btn-secondary">Select all</button>
+        <button (click)="unselectAll()" class="btn btn-sm btn-secondary">Unselect all</button>
+    </ng-template>
+    <ng-template ng-footer-tmp>
+        Selected count: {{selectedPeople.length}}
     </ng-template>
 </ng-select>
 ```
