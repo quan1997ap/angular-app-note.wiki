@@ -82,5 +82,31 @@ export class AppComponent {
 
 ```
 
-## Custom template
+## 2. Custom template
 https://github.com/ng-select/ng-select/blob/master/src/demo/app/examples/template-display-example/template-display-example.component.html
+```
+<ng-select
+    [multiple]="true"
+    [items]="serverSideFilterItems"
+    [(ngModel)]="selectedPeople"
+    placeholder="Select people"
+    bindLabel="name"
+    bindValue="name"
+    [typeahead]="peopleTypeahead">
+    <ng-template ng-typetosearch-tmp>
+        <div class="ng-option disabled">
+            Start typing...
+        </div>
+    </ng-template>
+    <ng-template ng-notfound-tmp let-searchTerm="searchTerm">
+        <div class="ng-option disabled">
+            No data found for "{{searchTerm}}"
+        </div>
+    </ng-template>
+    <ng-template ng-loadingtext-tmp let-searchTerm="searchTerm">
+        <div class="ng-option disabled">
+            Fetching data for "{{searchTerm}}"
+        </div>
+    </ng-template>
+</ng-select>
+```
