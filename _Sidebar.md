@@ -107,12 +107,11 @@
 > * [Skip Angular HTTP interceptor](https://github.com/quan1997ap/angular-app-note/wiki/Skip-an-Angular-HTTP-interceptor%3F)
 > * [Dependency-Injection](https://github.com/quan1997ap/angular-app-note/wiki/Dependency-Injection)
 > * [Service worker](https://github.com/quan1997ap/angular-app-note/wiki/Service-worker)
+> * [XSS](https://github.com/quan1997ap/angular-app-note/wiki/XSS:-Ch%C3%A8n-script-v%C3%A0o-HTML-%C4%91%E1%BB%83-ch%E1%BA%A1y-tr%C3%AAn-website)
+> * [Optimize Angular bundle size](https://github.com/quan1997ap/angular-app-note/wiki/Optimize-Angular-bundle-size)
 
 ### **16. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
-
-### **16. State-management**
-> * [Optimize Angular bundle size](https://github.com/quan1997ap/angular-app-note/wiki/Optimize-Angular-bundle-size)
 
 ### **17. Câu hỏi hay. State-management**
 > * [Phỏng vấn](https://github.com/quan1997ap/angular-app-note/wiki/C%C3%A2u-h%E1%BB%8Fi-ph%E1%BB%8Fng-v%E1%BA%A5n)
