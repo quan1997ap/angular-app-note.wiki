@@ -1,4 +1,4 @@
-**1. Custom search + infiniti scroll**
+## 1. Custom search + infiniti scroll
 
 Chú ý: 
 ```
@@ -81,3 +81,6 @@ export class AppComponent {
 }
 
 ```
+
+## Custom template
+https://github.com/ng-select/ng-select/blob/master/src/demo/app/examples/template-display-example/template-display-example.component.html
