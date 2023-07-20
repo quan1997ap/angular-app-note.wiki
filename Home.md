@@ -8,3 +8,5 @@ https://blog.tericcabrel.com/upload-files-to-the-nodejs-server-with-express-and-
 https://itzone.com.vn/vi/article/cai-thien-toc-do-load-trang-cua-express-dung-serve-static-file-bang-nodejs/
 
 https://pqina.nl/blog/upload-image-with-nodejs/
+
+https://viblo.asia/p/tim-hieu-ve-populate-trong-mongoogse-GrLZDvpE5k0
