@@ -81,10 +81,11 @@
 ### **11. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
 
-### **12. Visual Studio Code**
+### **12. Visual Studio Code - NVM**
 > * [Tùy chỉnh](https://github.com/quan1997ap/angular-app-note/wiki/11.1-T%C3%B9y-ch%E1%BB%89nh-Visual-Studio-Code)
 > * [Extensions](https://github.com/quan1997ap/angular-app-note/wiki/11.2-Visual-studio-code-extension)
 > * [Không nhận gitignore](https://github.com/quan1997ap/angular-app-note/wiki/11.3-Visual-studio-code---Kh%C3%B4ng-nh%E1%BA%ADn-gitignore)
+> * [NVM](https://github.com/quan1997ap/angular-app-note/wiki/14.2-Ph%E1%BA%A7n-m%E1%BB%81m-th%C3%B4ng-d%E1%BB%A5ng---nvm) 
 
 ### **13. Nginx + Deploy**
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
