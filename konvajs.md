@@ -1,7 +1,8 @@
 Vẽ shape
 
 ## 1. Poligon editor
-https://codepen.io/akitanak/pen/wEMQvL
+https://codepen.io/akitanak/pen/wEMQvL \
+https://konvajs.org/docs/sandbox/Image_Border_Highlighting.html \
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/028c7542-743f-436c-884a-b04c0f580aa6)
 
