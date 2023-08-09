@@ -100,77 +100,52 @@ The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/a
 
 ### Types of the Provider
 * **useClass** - this option tells Angular DI to instantiate a provided class when a dependency is injected
+      + Use the Class Provider useClass, when you want to provide an instance of the provided class.
+      + Vd: Test Service/ mock service . Chuyển giữa service thật và service mock có cùng các function giống nhau
+
+**Bước 2** Tạo service và test service
+```
+
+// Real Service
+export class ProductService {
+  getData() {
+    return 'real data';
+  }
+}
+
+// Mock service
+export class FakeProductService{
+  getData() {
+    return 'mock data';
+  }
+}
 
 ```
-Use the Class Provider useClass, when you want to provide an instance of the provided class.
+
+**Bước 2** Inject dependency 
+```
+providers :[{ provide: ProductService, useClass: ProductService }]   or  providers: [ProductService]
 ```
 
+**Bước 3** **Switching Dependencies** - Chuyển qua lại giữa 2 service để thuận tiện cho việc test
+
+```
+  providers :[{ provide: ProductService, useClass: FakeProductService }]
+```
+
+**Bước 4**
+```
+  // ... import bookService
+  this.bookService.getMockData();
+```
+Kết quả : 
+  + **useClass** service nào thì nhận kết quả hàm **getMockData()** tương ứng của service đó.
+  + **Angular DI to instantiate a provided class when a dependency is injected**
+
+
+Kết quả:
+   Nếu ``useClass: fakeProductService``` thì trong component sử
 
 * **useExisting** - allows you to alias a token and reference any existing one.
 * **useFactory** - allows you to define a function that constructs a dependency.
 * **useValue** - provides a static value that should be used as a dependency.
-
-## Use Class
-Có 2 class. real và mock
-
-**book-mock.service.ts**
-
-```
-import { Injectable } from '@nestjs/common';
-import { InjectModel } from '@nestjs/mongoose';
-import { Model } from 'mongoose';
-import { Book, BookDocument } from './book.schema';
-
-@Injectable()
-export class BookMockService {
-  constructor(@InjectModel(Book.name) private bookModel: Model<BookDocument>) {}
-
-  mockFunction() {
-    return 'mock data';
-  }
-}
-```
-
-**book.service.ts**
-```
-import { Injectable } from '@nestjs/common';
-import { InjectModel } from '@nestjs/mongoose';
-import { Model } from 'mongoose';
-import { Book, BookDocument } from './book.schema';
-
-@Injectable()
-export class BookService {
-  constructor(@InjectModel(Book.name) private bookModel: Model<BookDocument>) {}
-
-  realFunction() {
-    return 'real data';
-  }
-}
-```
-
-
-**book.module.ts**
-```
-import { BookService } from './book.service';
-@Module({
-  imports: [
-    MongooseModule.forFeature([{ name: Book.name, schema: BookSchema }]),
-  ],
-  controllers: [BookController],
-  providers: [
-    {
-      provide: BookService,
-      useClass: BookMockService,
-    },
-  ],
-})
-export class BookModule {}
-```
-
-## Use Value
-
-
-## Factory
-
-
-## Use exiting 
