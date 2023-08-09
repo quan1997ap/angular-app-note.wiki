@@ -44,7 +44,7 @@ Cách 2: providers :[{ provide: ProductService, useClass: ProductService }]
 
 ###  3.2.1 Types of the token
 
-The Providers are registered using the token. The tokens are used to locate the provider. 
+The Providers are registered using the token. The tokens are used to locate the provider. \
 Types of the token: **Type**, **String**, **Injection Token**
 
 * **Type** 
@@ -93,6 +93,8 @@ providers: [
 constructor(@Inject(API_URL) private apiURL: string) { 
 }
 ```
+
+
 ###  3.2.2 The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
 
