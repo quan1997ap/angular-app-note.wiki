@@ -22,6 +22,17 @@ It then instantiates the dependency using the instructions provided by the provi
 
 # Configuring the Angular Provider
 
+### 1. To Provide an instance of the dependency, we need to register it in the Providers metadata 
+```
+providers: [ProductService]
+```
+is an actual shorthand notation for the following syntax
+
+```
+providers :[{ provide: ProductService, useClass: ProductService }]
+```
+
+
 The Providers are registered using the token. The tokens are used to locate the provider. \
 We can create three types of the token. \
 Type Token, string token & Injection Token. \
