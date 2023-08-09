@@ -32,10 +32,14 @@ is an actual shorthand notation for the following syntax
 providers :[{ provide: ProductService, useClass: ProductService }]
 ```
 
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/1eebd7ed-e729-4eac-8726-f59a95d0e8b1)
 
+### Provide
 The Providers are registered using the token. The tokens are used to locate the provider. \
 We can create three types of the token. \
 Type Token, string token & Injection Token. \
+
+### The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
 There are four ways by which you can create the dependency: 
 They are  
