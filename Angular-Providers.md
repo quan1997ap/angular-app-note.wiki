@@ -27,7 +27,7 @@ It then instantiates the dependency using the instructions provided by the provi
 ```
 providers: [ProductService]
 ```
-is an actual shorthand notation for the following syntax
+**is an actual shorthand notation for the following syntax**
 
 ```
 providers :[{ provide: ProductService, useClass: ProductService }]
@@ -44,8 +44,8 @@ Types of the token: **Type**, **String**, **Injection Token**
 
 * Type 
 
+  + Inject the instance of the ProductService  => use the ProducService as the token
 ```
-- Inject the instance of the ProductService  => use the ProducService as the token
  
 // module.ts
   providers :[{ provide: ProductService, useClass: ProductService }]
@@ -93,6 +93,12 @@ The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/a
 
 ### Types of the Provider
 * **useClass** - this option tells Angular DI to instantiate a provided class when a dependency is injected
+
+```
+Use the Class Provider useClass, when you want to provide an instance of the provided class.
+```
+
+
 * **useExisting** - allows you to alias a token and reference any existing one.
 * **useFactory** - allows you to define a function that constructs a dependency.
 * **useValue** - provides a static value that should be used as a dependency.
