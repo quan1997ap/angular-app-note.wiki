@@ -51,3 +51,10 @@ https://codepen.io/atindo23/pen/byZEpY
 
 ## 6. Responsive_Canvas
 https://konvajs.org/docs/sandbox/Responsive_Canvas.html
+
+## 7. Gird display
+https://eecs.blog/javascript-2d-library-konva-js/?expand_article=1 \
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/8e8c2896-0b2e-4e8f-b971-ee88724d9679)
+
+## 8. Drag_and_drop Bounds ( kéo thả trong vùng xác định )
+https://konvajs.org/docs/drag_and_drop/Complex_Drag_and_Drop.html
