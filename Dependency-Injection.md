@@ -36,7 +36,7 @@ The metadata, providedIn: 'root', means that the HeroService is visible througho
 
 
 
-## Y nghia
+## Ý nghĩa
 ```
 @Injectable()
 export class CoursesService() {
