@@ -39,8 +39,11 @@ https://jsbin.com/wahetunepa/edit?html,js,output
 
 
 ## 3. Object selector
+* Select One
 https://konvajs.org/docs/selectors/Select_by_id.html
 
+* Select Many
+https://stackoverflow.com/questions/47395110/selecting-by-drawing-a-box-around-objects-in-konva
 
 
 ## 4. Event
