@@ -47,6 +47,7 @@ Cách 2: providers :[{ provide: ProductService, useClass: ProductService }]
 The Providers are registered using the token. The tokens are used to locate the provider. \
 Types of the token: **Type**, **String**, **Injection Token**
 
+----------------------------------------------------------------------------------------------------------------------------
 * **Type** 
 
   + Inject the instance of the ProductService  => use the ProducService as the token
@@ -62,6 +63,7 @@ Types of the token: **Type**, **String**, **Injection Token**
     ) {}
 ```
 
+----------------------------------------------------------------------------------------------------------------------------
 
 * **String** 
 ```
@@ -78,6 +80,7 @@ Types of the token: **Type**, **String**, **Injection Token**
  }
 
 ```
+----------------------------------------------------------------------------------------------------------------------------
 
 * **Injection Token**: Tạo token động
 
@@ -99,6 +102,8 @@ constructor(@Inject(API_URL) private apiURL: string) {
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
 
 ### Types of the Provider
+
+----------------------------------------------------------------------------------------------------------------------------
 * **useClass** - this option tells Angular DI to instantiate a provided class when a dependency is injected
       + Use the Class Provider useClass, when you want to provide an instance of the provided class.
       + Vd: Test Service/ mock service . Chuyển giữa service thật và service mock có cùng các function giống nhau
@@ -133,7 +138,7 @@ providers :[{ provide: ProductService, useClass: ProductService }]   or  provide
   providers :[{ provide: ProductService, useClass: FakeProductService }]
 ```
 
-**Bước 4: **
+**Bước 4:**
 ```
   // ... import bookService
   this.bookService.getMockData();
@@ -146,13 +151,36 @@ Kết quả :
 Kết quả:
    Nếu ``useClass: fakeProductService``` thì trong component sử
 
-
+----------------------------------------------------------------------------------------------------------------------------
 
 * **useExisting** - allows you to alias a token and reference any existing one.
 
 
-* **useFactory** - allows you to define a function that constructs a dependency.
+  
+----------------------------------------------------------------------------------------------------------------------------
 
+* **useFactory** - allows you to define a function that constructs a dependency.
+  + We usually use the useFactory when we want to return an object based on a certain condition.
+  + Use case
+      Khi muốn inject 1 service ( ProductService / FakeProductService ) dựa trên giá trị **USE_FAKE**.\
+      ProductService cần sử dụng dependence LoggerService. Thì thêm các thành phần đó vào mảng **deps**
+      => (deps: ['USE_FAKE', LoggerService])
+```
+  providers: [
+    { provide: LoggerService, useClass: LoggerService },
+ 
+    { provide: 'USE_FAKE', useValue: true },
+ 
+    {
+      provide: ProductService,
+      useFactory: (USE_FAKE, LoggerService) =>
+        USE_FAKE ? new FakeProductService() : new ProductService(LoggerService),
+      deps: ['USE_FAKE', LoggerService]
+    }
+  ]
+```
+
+----------------------------------------------------------------------------------------------------------------------------
 
 * **useValue** - provides a static value that should be used as a dependency.
 
