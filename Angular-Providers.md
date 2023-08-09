@@ -1,6 +1,8 @@
 # 1. Custom service/instance cần sử dụng. 
 https://www.tektutorialshub.com/angular/angular-providers/
 
+
+
 # 2. What are Angular Providers
 The Angular Provider is an instruction (or recipe) that describes how an object for a certain token is created. 
 The Angular Providers is an array of such instructions (Provider). 
@@ -9,7 +11,6 @@ The Angular Providers is an array of such instructions (Provider).
 **Register the services in the Providers metadata. There are two way**
 1. Register directly in the Providers array of the @NgModule or @Component or in @Directive.  
 2. Or use the providedIn property of the @[Injectable](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) decorator.
-
 
 ### Các bước 1 injector hoạt động
 **Bước 1:** 
@@ -21,16 +22,19 @@ The [Injector](https://www.tektutorialshub.com/angular/angular-injector-injectab
 **Bước 3:**
 It then instantiates the dependency using the instructions provided by the provider. The Injector then injects the instance of the dependency into the Components/Services. 
 
+
+
+
 # 3. Configuring the Angular Provider
 
-## 3.1. To Provide an instance of the dependency, we need to register it in the Providers metadata 
-```
-providers: [ProductService]
-```
-**is an actual shorthand notation for the following syntax**
+## 3.1. Register dependency
+To Provide an instance of the dependency, we need to register it in the Providers metadata 
+Có 2 cách để đăng kí dependence ( **2 cách tương tự nhau**)
 
 ```
-providers :[{ provide: ProductService, useClass: ProductService }]
+Cách 1: providers: [ProductService]
+
+Cách 2: providers :[{ provide: ProductService, useClass: ProductService }]
 ```
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/1eebd7ed-e729-4eac-8726-f59a95d0e8b1)
@@ -42,7 +46,7 @@ providers :[{ provide: ProductService, useClass: ProductService }]
 The Providers are registered using the token. The tokens are used to locate the provider. 
 Types of the token: **Type**, **String**, **Injection Token**
 
-* Type 
+* **Type** 
 
   + Inject the instance of the ProductService  => use the ProducService as the token
 ```
@@ -58,7 +62,7 @@ Types of the token: **Type**, **String**, **Injection Token**
 ```
 
 
-* String 
+* **String** 
 ```
 // module.ts
  {provide:'PRODUCT_SERVICE', useClass: ProductService }, 
@@ -74,7 +78,7 @@ Types of the token: **Type**, **String**, **Injection Token**
 
 ```
 
-* Injection Token: Tạo token động
+* **Injection Token**: Tạo token động
 
 ```
 // module.ts
