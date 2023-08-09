@@ -37,10 +37,38 @@ providers :[{ provide: ProductService, useClass: ProductService }]
 
 ### Provide
 The Providers are registered using the token. The tokens are used to locate the provider. \
-We can create three types of the token:
-* Type , 
+We can create three types of the token: **Type**, **String**, **Injection Token**
+
+* Type 
+
+```
+- Inject the instance of the ProductService  => use the ProducService as the token
+
+  providers :[{ provide: ProductService, useClass: ProductService }]
+
+   class ProductComponent { 
+    constructor(
+         private productService : ProductService
+    ) {}
+```
+
+
 * String 
+```
+ {provide:'PRODUCT_SERVICE', useClass: ProductService }, 
+ {provide:'USE_FAKE', useValue: true },   
+ {provide:'APIURL', useValue: 'http://SomeEndPoint.com/api' },    
+
+ class ProductComponent {
+    constructor(
+        @Inject('PRODUCTSERVICE') private prdService:ProductService,
+        @Inject('APIURL') private apiURL:string ) { }
+ }
+
+```
+
 * Injection Token
+
 
 ### The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
