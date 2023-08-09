@@ -40,10 +40,10 @@ The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/a
 There are four ways by which you can create the dependency: 
 They are  
 
-* Class Provider (useClass), 
-* Value Provider (useValue ), 
-* Factory Provider ( useFactory )
-* Aliased Class Provider ( useExisting).
+* **useClass** - this option tells Angular DI to instantiate a provided class when a dependency is injected
+* **useExisting** - allows you to alias a token and reference any existing one.
+* **useFactory** - allows you to define a function that constructs a dependency.
+* **useValue** - provides a static value that should be used as a dependency.
 
 ## Use Class
 Có 2 class. real và mock
