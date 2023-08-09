@@ -43,9 +43,11 @@ We can create three types of the token: **Type**, **String**, **Injection Token*
 
 ```
 - Inject the instance of the ProductService  => use the ProducService as the token
-
+ 
+// module.ts
   providers :[{ provide: ProductService, useClass: ProductService }]
 
+// component.ts
    class ProductComponent { 
     constructor(
          private productService : ProductService
@@ -55,10 +57,12 @@ We can create three types of the token: **Type**, **String**, **Injection Token*
 
 * String 
 ```
+// module.ts
  {provide:'PRODUCT_SERVICE', useClass: ProductService }, 
  {provide:'USE_FAKE', useValue: true },   
  {provide:'APIURL', useValue: 'http://SomeEndPoint.com/api' },    
 
+// component.ts
  class ProductComponent {
     constructor(
         @Inject('PRODUCTSERVICE') private prdService:ProductService,
@@ -67,9 +71,20 @@ We can create three types of the token: **Type**, **String**, **Injection Token*
 
 ```
 
-* Injection Token
+* Injection Token: Tạo token động
+
+```
+// module.ts
+export const API_URL= new InjectionToken<string>(''); 
+providers: [ 
+    { provide: API_URL, useValue: 'http://SomeEndPoint.com/api' }
+]
 
 
+// component.ts
+constructor(@Inject(API_URL) private apiURL: string) { 
+}
+```
 ### The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
 There are four ways by which you can create the dependency: 
