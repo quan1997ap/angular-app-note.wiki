@@ -28,6 +28,7 @@ It then instantiates the dependency using the instructions provided by the provi
 # 3. Configuring the Angular Provider
 
 ## 3.1. Register dependency
+
 To Provide an instance of the dependency, we need to register it in the Providers metadata 
 Có 2 cách để đăng kí dependence ( **2 cách tương tự nhau**)
 
