@@ -103,7 +103,7 @@ The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/a
       + Use the Class Provider useClass, when you want to provide an instance of the provided class.
       + Vd: Test Service/ mock service . Chuyển giữa service thật và service mock có cùng các function giống nhau
 
-**Bước 2** Tạo service và test service
+**Bước 1:** Tạo service và test service
 ```
 
 // Real Service
@@ -122,18 +122,18 @@ export class FakeProductService{
 
 ```
 
-**Bước 2** Inject dependency 
+**Bước 2: ** Inject dependency 
 ```
 providers :[{ provide: ProductService, useClass: ProductService }]   or  providers: [ProductService]
 ```
 
-**Bước 3** **Switching Dependencies** - Chuyển qua lại giữa 2 service để thuận tiện cho việc test
+**Bước 3: ** **Switching Dependencies** - Chuyển qua lại giữa 2 service để thuận tiện cho việc test
 
 ```
   providers :[{ provide: ProductService, useClass: FakeProductService }]
 ```
 
-**Bước 4**
+**Bước 4: **
 ```
   // ... import bookService
   this.bookService.getMockData();
@@ -146,6 +146,10 @@ Kết quả :
 Kết quả:
    Nếu ``useClass: fakeProductService``` thì trong component sử
 
+
+
 * **useExisting** - allows you to alias a token and reference any existing one.
+
+
 * **useFactory** - allows you to define a function that constructs a dependency.
 * **useValue** - provides a static value that should be used as a dependency.
