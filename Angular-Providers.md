@@ -37,7 +37,7 @@ providers :[{ provide: ProductService, useClass: ProductService }]
 
 ## 3.2.  Provide
 
-### Types of the token
+###  3.2.1 Types of the token
 
 The Providers are registered using the token. The tokens are used to locate the provider. 
 Types of the token: **Type**, **String**, **Injection Token**
@@ -88,10 +88,10 @@ providers: [
 constructor(@Inject(API_URL) private apiURL: string) { 
 }
 ```
-### The Provider
+###  3.2.2 The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
 
-### Types of the token
+### Types of the Provider
 * **useClass** - this option tells Angular DI to instantiate a provided class when a dependency is injected
 * **useExisting** - allows you to alias a token and reference any existing one.
 * **useFactory** - allows you to define a function that constructs a dependency.
