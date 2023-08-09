@@ -33,6 +33,7 @@
 > * [Angular Form - Reactive Form](https://github.com/quan1997ap/angular-app-note/wiki/4.-Angular-Form)
 > * [Angular Form - Template driven form](https://github.com/quan1997ap/angular-app-note/wiki/4.2-Angular-Form---template-driven-form)
 > * [CanActivate & Resolve](https://github.com/quan1997ap/angular-app-note/wiki/CanActivate-and-Resolver)
+> * [Angular Providers](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Providers)
 
 ### **6. JS/TS function**
 > * [Hoisting-javascript](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Hoisting-javascript)
