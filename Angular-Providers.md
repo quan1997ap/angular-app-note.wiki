@@ -122,12 +122,12 @@ export class FakeProductService{
 
 ```
 
-**Bước 2: ** Inject dependency 
+**Bước 2:** Inject dependency 
 ```
 providers :[{ provide: ProductService, useClass: ProductService }]   or  providers: [ProductService]
 ```
 
-**Bước 3: ** **Switching Dependencies** - Chuyển qua lại giữa 2 service để thuận tiện cho việc test
+**Bước 3:** **Switching Dependencies** - Chuyển qua lại giữa 2 service để thuận tiện cho việc test
 
 ```
   providers :[{ provide: ProductService, useClass: FakeProductService }]
