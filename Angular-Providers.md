@@ -23,7 +23,7 @@ It then instantiates the dependency using the instructions provided by the provi
 
 # 3. Configuring the Angular Provider
 
-### 1. To Provide an instance of the dependency, we need to register it in the Providers metadata 
+## 1. To Provide an instance of the dependency, we need to register it in the Providers metadata 
 ```
 providers: [ProductService]
 ```
@@ -35,9 +35,12 @@ providers :[{ provide: ProductService, useClass: ProductService }]
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/1eebd7ed-e729-4eac-8726-f59a95d0e8b1)
 
-### Provide
-The Providers are registered using the token. The tokens are used to locate the provider. \
-We can create three types of the token: **Type**, **String**, **Injection Token**
+## Provide
+
+### Types of the token
+
+The Providers are registered using the token. The tokens are used to locate the provider. 
+Types of the token: **Type**, **String**, **Injection Token**
 
 * Type 
 
@@ -87,9 +90,8 @@ constructor(@Inject(API_URL) private apiURL: string) {
 ```
 ### The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
-There are four ways by which you can create the dependency: 
-They are  
 
+### Types of the token
 * **useClass** - this option tells Angular DI to instantiate a provided class when a dependency is injected
 * **useExisting** - allows you to alias a token and reference any existing one.
 * **useFactory** - allows you to define a function that constructs a dependency.
