@@ -1,1 +1,30 @@
 Vẽ shape
+
+## 1. Poligon editor
+https://codepen.io/akitanak/pen/wEMQvL
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/028c7542-743f-436c-884a-b04c0f580aa6)
+
+
+
+## 2. How to modify line points with anchors
+
+https://konvajs.org/docs/sandbox/Modify_Curves_with_Anchor_Points.html 
+
+### 2.1. Spline konvajs editor
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/425f25b3-8164-4730-9e07-d3b11a0888e8)
+
+
+### 2.2. Line konvajs editor
+https://jsbin.com/wahetunepa/edit?html,js,output
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/c71e5749-a72c-41d5-877d-a03e57bf2088)
+
+
+## 3. Object selector
+https://konvajs.org/docs/selectors/Select_by_id.html
+
+
+
+## 4. Event
+https://konvajs.org/docs/events/Binding_Events.html
