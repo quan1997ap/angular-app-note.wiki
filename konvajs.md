@@ -9,11 +9,12 @@ https://codepen.io/akitanak/pen/wEMQvL
 
 ## 2. How to modify line points with anchors
 
-https://konvajs.org/docs/sandbox/Modify_Curves_with_Anchor_Points.html 
-
 ### 2.1. Spline konvajs editor
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/425f25b3-8164-4730-9e07-d3b11a0888e8)
 
+**Kết hợp** \
+https://konvajs.org/docs/shapes/Line_-_Spline.html  \
+https://konvajs.org/docs/sandbox/Modify_Curves_with_Anchor_Points.html 
 
 ### 2.2. Line konvajs editor
 https://jsbin.com/wahetunepa/edit?html,js,output
