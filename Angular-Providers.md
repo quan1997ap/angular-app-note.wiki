@@ -1,6 +1,7 @@
-# Custom service/instance cần sử dụng. https://www.tektutorialshub.com/angular/angular-providers/
+# 1. Custom service/instance cần sử dụng. 
+https://www.tektutorialshub.com/angular/angular-providers/
 
-#  What are Angular Providers
+# 2. What are Angular Providers
 The Angular Provider is an instruction (or recipe) that describes how an object for a certain token is created. 
 The Angular Providers is an array of such instructions (Provider). 
 **Each provider is uniquely identified by a token (or DI  Token ) in the Providers Array.** 
@@ -20,7 +21,7 @@ The [Injector](https://www.tektutorialshub.com/angular/angular-injector-injectab
 **Bước 3:**
 It then instantiates the dependency using the instructions provided by the provider. The Injector then injects the instance of the dependency into the Components/Services. 
 
-# Configuring the Angular Provider
+# 3. Configuring the Angular Provider
 
 ### 1. To Provide an instance of the dependency, we need to register it in the Providers metadata 
 ```
@@ -36,8 +37,10 @@ providers :[{ provide: ProductService, useClass: ProductService }]
 
 ### Provide
 The Providers are registered using the token. The tokens are used to locate the provider. \
-We can create three types of the token. \
-Type Token, string token & Injection Token. \
+We can create three types of the token:
+* Type , 
+* String 
+* Injection Token
 
 ### The Provider
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
