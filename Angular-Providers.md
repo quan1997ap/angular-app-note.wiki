@@ -152,4 +152,27 @@ Kết quả:
 
 
 * **useFactory** - allows you to define a function that constructs a dependency.
+
+
 * **useValue** - provides a static value that should be used as a dependency.
+
+```
+
+const APP_CONFIG =  Object.freeze({
+  serviceURL: 'www.serviceUrl.comapi',
+  IsDevleomentMode: true
+});
+
+
+providers: [
+    { provide: 'APP_CONFIG', useValue: APP_CONFIG }
+]
+
+export class AppComponent {  
+constructor(
+    @Inject('APP_CONFIG') public appConfig: any
+  ) {}
+}
+
+
+```
