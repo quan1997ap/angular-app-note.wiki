@@ -58,3 +58,6 @@ https://eecs.blog/javascript-2d-library-konva-js/?expand_article=1 \
 
 ## 8. Drag_and_drop Bounds ( kéo thả trong vùng xác định )
 https://konvajs.org/docs/drag_and_drop/Complex_Drag_and_Drop.html
+
+## 9. Draw with the left mouse button and drag the stage with the right mouse button?
+https://stackoverflow.com/questions/54073037/is-it-possible-in-konva-js-to-draw-with-the-left-mouse-button-and-drag-the-stage
