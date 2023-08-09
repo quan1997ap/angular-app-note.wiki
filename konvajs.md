@@ -48,3 +48,6 @@ https://konvajs.org/docs/events/Binding_Events.html
 
 ## 5. [Zoom and Drag with Konva.js](https://codepen.io/atindo23/pen/byZEpY)
 https://codepen.io/atindo23/pen/byZEpY
+
+## 6. Responsive_Canvas
+https://konvajs.org/docs/sandbox/Responsive_Canvas.html
