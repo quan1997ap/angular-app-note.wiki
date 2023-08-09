@@ -1,4 +1,26 @@
-## Custom service/instance cần sử dụng. https://www.tektutorialshub.com/angular/angular-providers/
+# Custom service/instance cần sử dụng. https://www.tektutorialshub.com/angular/angular-providers/
+
+#  What are Angular Providers
+The Angular Provider is an instruction (or recipe) that describes how an object for a certain token is created. \
+The Angular Providers is an array of such instructions (Provider). \
+**Each provider is uniquely identified by a token (or DI  Token ) in the Providers Array.** \
+
+**Register the services in the Providers metadata. There are two way**
+1. Register directly in the Providers array of the @NgModule or @Component or in @Directive.  
+2. Or use the providedIn property of the @[Injectable](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) decorator.
+
+
+### Các bước 1 injector hoạt động
+**Bước 1:** 
+The [Angular Components](https://www.tektutorialshub.com/angular/angular-component/) or [Angular Services](https://www.tektutorialshub.com/angular/angular-services/) declare the dependencies they need in their constructor. \
+
+**Bước 2:**
+The [Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) reads the dependencies and looks for the provider in the providers array using the Token.  \
+
+**Bước 3:**
+It then instantiates the dependency using the instructions provided by the provider. The Injector then injects the instance of the dependency into the Components/Services. \
+
+# Configuring the Angular Provider
 
 The Providers are registered using the token. The tokens are used to locate the provider. \
 We can create three types of the token. \
@@ -6,12 +28,13 @@ Type Token, string token & Injection Token. \
 The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
 There are four ways by which you can create the dependency: 
 They are  
+
 * Class Provider (useClass), 
 * Value Provider (useValue ), 
 * Factory Provider ( useFactory )
 * Aliased Class Provider ( useExisting).
 
-# Use Class
+## Use Class
 Có 2 class. real và mock
 
 **book-mock.service.ts**
@@ -68,10 +91,10 @@ import { BookService } from './book.service';
 export class BookModule {}
 ```
 
-# Use Value
+## Use Value
 
 
-# Factory
+## Factory
 
 
-# Use exiting 
+## Use exiting 
