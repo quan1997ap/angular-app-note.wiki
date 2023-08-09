@@ -45,3 +45,6 @@ https://konvajs.org/docs/selectors/Select_by_id.html
 
 ## 4. Event
 https://konvajs.org/docs/events/Binding_Events.html
+
+## 5. [Zoom and Drag with Konva.js](https://codepen.io/atindo23/pen/byZEpY)
+https://codepen.io/atindo23/pen/byZEpY
