@@ -4,6 +4,21 @@ Vẽ shape
 https://codepen.io/akitanak/pen/wEMQvL \
 https://konvajs.org/docs/sandbox/Image_Border_Highlighting.html \
 
+```
+var polygon = new Konva.Line({
+  points: circlesToPoints(circles),
+  fill: '#ff000088',
+  stroke: '#ff0000',
+  strokeWidth: 1,
+  draggable: false,
+  closed: false,
+  dash:[]
+});
+```
+
+**closed: false**: Line-Spline \
+**closed: true**: polygon 
+
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/028c7542-743f-436c-884a-b04c0f580aa6)
 
 
