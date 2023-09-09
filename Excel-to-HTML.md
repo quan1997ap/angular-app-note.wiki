@@ -32,6 +32,8 @@ Mở html -> Xóa
 ```
 
 **Bước 8**: Thêm padding table vào file css
-td{
-    padding: 8px 12px;
-}
+```
+  td{
+      padding: 8px 12px;
+  }
+```
