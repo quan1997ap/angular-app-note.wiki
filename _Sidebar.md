@@ -66,6 +66,7 @@
 ### **9. File note**
 
 ### **10. Library**
+> * [Table excel to HTML](https://github.com/quan1997ap/angular-app-note/wiki/Excel-to-HTML)
 > * [exceljs](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-exceljs)
 > * [Angular Overlay](https://github.com/quan1997ap/angular-app-note/wiki/9.1-Library-Overlay)
 > * [Upload File](https://github.com/quan1997ap/angular-app-note/wiki/9.3-Upload-File)
