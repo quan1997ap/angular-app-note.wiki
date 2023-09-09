@@ -37,3 +37,7 @@ Mở html -> Xóa
       padding: 8px 12px;
   }
 ```
+
+**Bước 9**: Copy phần table
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/f0120e43-86df-4df2-9a40-c6d7b3157e7b)
