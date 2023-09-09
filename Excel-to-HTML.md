@@ -30,3 +30,8 @@ Mở html -> Xóa
         <col class="col1">
         <col class="col2">
 ```
+
+**Bước 8**: Thêm padding table vào file css
+td{
+    padding: 8px 12px;
+}
