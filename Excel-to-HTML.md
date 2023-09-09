@@ -1,0 +1,32 @@
+**Bước 1:** Tạo file
+  Copy table từ word -> excel
+
+**Bước 2:** Tăng fontsize -> 12px
+
+**Bước 3:** Chỉnh border
+```
+  Bỏ các border không cần thiết
+``` 
+
+**Bước 4:** Auto fit row height
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/f378fdfb-db12-4b3d-ac0c-82db77206b50)
+
+
+**Bước 5:**
+Dùng web https://convertio.co/vn/ convert excel to HTMl
+
+**Bước 6:**
+Mở html -> Xóa   
+```
+   .gridlines td { border:1px dotted black }
+   .gridlines th { border:1px dotted black }
+```
+
+**Bước 7:**
+Mở html -> Xóa
+```
+        <col class="col0">
+        <col class="col1">
+        <col class="col2">
+```
