@@ -10,6 +10,11 @@
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/0cafb707-b4c2-4329-9d47-bb7a75d9a11c)
 
+```
+  Nên căn chỉnh để các table có chiều dài bằng nhau. Vd : Thêm 2 cột cho table trên
+```
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/c00c0261-05c4-4c21-aa52-805f309e6de4)
+
 
 **Bước 4:** Auto fit row height
 
@@ -17,6 +22,7 @@
 
 
 **Bước 5:**
+Đóng file.
 Dùng web https://convertio.co/vn/ convert excel to HTMl
 
 **Bước 6:**
