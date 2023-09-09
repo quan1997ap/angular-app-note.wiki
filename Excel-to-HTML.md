@@ -5,8 +5,11 @@
 
 **Bước 3:** Chỉnh border
 ```
-  Bỏ các border không cần thiết
+  Bỏ các border không cần thiết. Vd phần dư, phần ngăn cách giữa các table
 ``` 
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/0cafb707-b4c2-4329-9d47-bb7a75d9a11c)
+
 
 **Bước 4:** Auto fit row height
 
