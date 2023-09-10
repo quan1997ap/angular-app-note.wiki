@@ -51,6 +51,26 @@ Mở html -> Xóa
         }
 ```
 
+# Chú ý
+**Khi in mà table k break qua trang mới** 
+```
+   style="page-break-after: always;"
+```
+
+**Khi in mà table tràn quá page A4:**
+```
+   td{
+      padding: 8px 12px;  -> padding: 12px 4px;
+   }
+```
+
+**Thêm page print padding**
+```
+   @page {
+      padding-left: 20px;
+      padding-right: 20px;
+   }
+```
 **Bước 9**: Copy phần table
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/f0120e43-86df-4df2-9a40-c6d7b3157e7b)
