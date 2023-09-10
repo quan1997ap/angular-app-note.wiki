@@ -1,7 +1,7 @@
 **Bước 1:** Tạo file
   Copy table từ word -> excel
 
-**Bước 2:** Tăng fontsize -> 12px
+**Bước 2:** Tăng fontsize -> **12px**
 
 **Bước 3:** Chỉnh border
 ```
@@ -42,9 +42,13 @@ Mở html -> Xóa
 
 **Bước 8**: Thêm padding table vào file css
 ```
-  td{
-      padding: 8px 12px;
-  }
+        td{
+            padding: 8px 12px;
+        }
+        .table{
+            width: 100%;
+            max-width: 1300px;
+        }
 ```
 
 **Bước 9**: Copy phần table
