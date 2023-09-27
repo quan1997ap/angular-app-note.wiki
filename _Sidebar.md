@@ -120,3 +120,5 @@
 
 ### **17. Câu hỏi hay. State-management**
 > * [Phỏng vấn](https://github.com/quan1997ap/angular-app-note/wiki/C%C3%A2u-h%E1%BB%8Fi-ph%E1%BB%8Fng-v%E1%BA%A5n)
+
+### **18. Git**
