@@ -122,3 +122,5 @@
 > * [Phỏng vấn](https://github.com/quan1997ap/angular-app-note/wiki/C%C3%A2u-h%E1%BB%8Fi-ph%E1%BB%8Fng-v%E1%BA%A5n)
 
 ### **18. Git**
+
+> * [Gộp nhiều commit thành 1 commit](https://github.com/quan1997ap/angular-app-note/wiki/G%E1%BB%99p-nhi%E1%BB%81u-commit-tr%C3%AAn-1-nh%C3%A1nh-th%C3%A0nh-1-commit)
