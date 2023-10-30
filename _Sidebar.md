@@ -32,6 +32,7 @@
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
 > * [Angular Form - Reactive Form](https://github.com/quan1997ap/angular-app-note/wiki/4.-Angular-Form)
 > * [Angular Form - Template driven form](https://github.com/quan1997ap/angular-app-note/wiki/4.2-Angular-Form---template-driven-form)
+> * [Angular-Validator](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Validator)
 > * [CanActivate & Resolve](https://github.com/quan1997ap/angular-app-note/wiki/CanActivate-and-Resolver)
 > * [Angular Providers](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Providers)
 
