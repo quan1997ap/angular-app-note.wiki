@@ -127,6 +127,8 @@
 
 > * [Gộp nhiều commit thành 1 commit](https://github.com/quan1997ap/angular-app-note/wiki/G%E1%BB%99p-nhi%E1%BB%81u-commit-tr%C3%AAn-1-nh%C3%A1nh-th%C3%A0nh-1-commit)
 
+> * [End Of Line](https://github.com/quan1997ap/angular-app-note/wiki/End-Of-Line-(-CRLF-vs-LF-))
+
 ### **19. Design patterns**
 > * [Dependency Injection Pattern](https://github.com/quan1997ap/angular-app-note/wiki/Dependency-Injection-Pattern)
 > * [SOLID Pattern]()
