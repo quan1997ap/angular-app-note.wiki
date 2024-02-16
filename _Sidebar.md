@@ -83,6 +83,7 @@
 > * [konvajs](https://github.com/quan1997ap/angular-app-note/wiki/konvajs)
 ### **11. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
+> * [GG translate](https://github.com/quan1997ap/angular-app-note/wiki/GG-translate)
 
 ### **12. Visual Studio Code - NVM**
 > * [Tùy chỉnh](https://github.com/quan1997ap/angular-app-note/wiki/11.1-T%C3%B9y-ch%E1%BB%89nh-Visual-Studio-Code)
