@@ -25,11 +25,13 @@
 ```
 
 ## Phân quyền keycloak
+
 ### 3 quy trình thiết yếu:
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/93b967d2-f0ef-4c61-b051-14d837042115)
 
 ### Các khái niệm cơ bản
+
   https://www.keycloak.org/docs/latest/authorization_services/index.html#_overview
   - Resource: Có thể là  web page, a RESTFul resource, a file in your file system.
   - Scopes: Các hành động có thể thực hiện với resource. Có thể có 1 hoặc nhiều hành động với 1 resource( CRUD )
@@ -42,10 +44,31 @@
     + Token Endpoint ( OAuth2  ) 
     + Resource Management Endpoint
     + Permission Management Endpoint
-
-
-
- 
   
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/d94f1c8f-d1ce-4903-89e5-92aba0526c72)
 
+
+### Manage resource server
+  - Tạo Client Application
+  - Enabling authorization services
+    + Trong tab Authorization chứa các thông tin  
+        **Settings**
+        General settings for your resource server. For more details about this page see the [Resource Server Settings](https://www.keycloak.org/docs/latest/authorization_services/index.html#resource_server_settings) section.
+
+        **Resource**
+        From this page, you can manage your application’s [resources](https://www.keycloak.org/docs/latest/authorization_services/index.html#_resource_overview).
+
+        **Authorization Scopes**
+        From this page, you can manage [scopes](https://www.keycloak.org/docs/latest/authorization_services/index.html#_resource_overview).
+
+        **Policies**
+        From this page, you can manage [authorization policies](https://www.keycloak.org/docs/latest/authorization_services/index.html#_policy_overview) and define the conditions that must be met to grant a permission.
+
+        **Permissions**
+        From this page, you can manage the [permissions](https://www.keycloak.org/docs/latest/authorization_services/index.html#_permission_overview) for your protected resources and scopes by linking them with the policies you created.
+
+        **Evaluate**
+        From this page, you can [simulate authorization requests](https://www.keycloak.org/docs/latest/authorization_services/index.html#_policy_evaluation_overview) and view the result of the evaluation of the permissions and authorization policies you have defined.
+
+        **Export Settings**
+        From this page, you can [export](https://www.keycloak.org/docs/latest/authorization_services/index.html#_resource_server_import_config) the authorization settings to a JSON file.
