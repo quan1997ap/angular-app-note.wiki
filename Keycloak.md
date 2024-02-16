@@ -23,7 +23,73 @@
         loadChildren: () => import('./modules/auth-callback/auth-callback.module').then((m) => m.AuthCallbackModule),
     },
 ```
+4. Setup auth-guard
+[auth-guard.ts.txt](https://github.com/quan1997ap/angular-app-note/files/14307831/auth-guard.ts.txt)
+```
+import { Injectable } from '@angular/core';
+import { CanActivate, CanActivateChild, Router } from '@angular/router';
+import { NgxPermissionsService } from 'ngx-permissions';
+import { Observable, of } from 'rxjs';
+import { map, tap, catchError } from 'rxjs/operators';
+import { AuthService } from '../services/data/auth.service';
 
+@Injectable({
+  providedIn: 'root',
+})
+export class AuthGuard implements CanActivate, CanActivateChild {
+  constructor(
+    private authService: AuthService,
+    private ps: NgxPermissionsService,
+    private router: Router,
+  ) {
+  }
+
+  canActivate(): Observable<boolean> | Promise<boolean> | boolean {
+    if (this.authService.isLoggedIn()) {
+      return this.authService.getLoggedUserRole().pipe(
+        // Load user role in Test Management System : 'ADMIN', USER'
+        tap( (userSystemRole: string) => {
+            // console.log(`User System Role`, userSystemRole);
+            this.ps.loadPermissions([userSystemRole]);
+          }
+        ),
+        // allow access router ( get member role successfully )
+        map( (userSystemRole: string) => true ),
+        catchError((err) => {
+          this.router.navigate(['error/500']);
+          return of(false);
+        })
+      )
+    } else {
+      this.authService.startAuthentication().then();
+      return false;
+    }
+  }
+
+  canActivateChild(): boolean {
+    if (this.authService.isLoggedIn()) {
+      return true;
+    }
+    this.authService.startAuthentication().then();
+    return false;
+  }
+}
+```
+
+```
+const routes: Routes = [
+  {
+    path: '',
+    canActivate: [AuthGuard],
+    canActivateChild: [AuthGuard],
+    children: [
+      {
+        path: '',
+        pathMatch: 'full',
+        redirectTo: 'project-management',
+      },
+    ...
+```
 ## Phân quyền keycloak
 
 ### 3 quy trình thiết yếu:
