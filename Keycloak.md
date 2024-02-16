@@ -1,10 +1,22 @@
-## Tích hợp keycloak
-1. Install 
+# 1. Authentication và Authorization
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/f5db3b02-78f3-4401-bf5a-c23c1c89b0b2)
+
+**Authentication** (xác thực)  là quá trình kiểm tra danh tính một tài khoản đang vào hệ thống hiện tại thông qua một hệ thống xác thực.  
+**Authorization** (ủy quyền) là quá trình để xác định người dùng có được xác thực có quyền truy cập vào các tài nguyên cụ thể hay không
+
+Authentication (xác thực) và Authorization (ủy quyền) là hai quá trình khác nhau trong quản lý an toàn thông tin.
+Ví dụ, khi bạn đăng nhập vào một trang web, quá trình đăng nhập sẽ xác thực tài khoản của bạn (trong trường hợp này chính là quá trình Authencation). Sau đó, quá trình ủy quyền (Authorization) sẽ xác định những chức năng mà bạn có thể truy cập và sử dụng trong trang web đó.
+
+# 2 Tích hợp keycloak
+## 2.1 Authentication với keycloak
+
+2.1.1 Install 
 ```
     "oidc-client": "^1.5.0",
 ```
 
-2. Cấu hình 
+2.1.2. Cấu hình 
 ```
     // Keycloak
     authority: "http://10.1.40.172:8000/realms/VDS",
@@ -15,7 +27,7 @@
     scope: "email profile",
 ```
 
-3. Setup Routing 
+2.1.3. Setup Routing 
 [auth-callback.rar.txt](https://github.com/quan1997ap/angular-app-note/files/14305273/auth-callback.rar.txt)
 ```
     {
@@ -23,7 +35,7 @@
         loadChildren: () => import('./modules/auth-callback/auth-callback.module').then((m) => m.AuthCallbackModule),
     },
 ```
-4. Setup auth-guard + auth service: 
+2.1.4. Setup auth-guard + auth service: 
 [auth-guard.ts.txt](https://github.com/quan1997ap/angular-app-note/files/14307831/auth-guard.ts.txt) , 
 [auth.service.ts.txt](https://github.com/quan1997ap/angular-app-note/files/14307904/auth.service.ts.txt)
 
