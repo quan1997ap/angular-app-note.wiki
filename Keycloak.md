@@ -104,13 +104,13 @@ const routes: Routes = [
       },
     ...
 ```
-## Phân quyền keycloak
+## 2.2 Phân quyền keycloak
 
-### 3 quy trình thiết yếu:
+### 2.2.1. 3 quy trình thiết yếu:
 
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/93b967d2-f0ef-4c61-b051-14d837042115)
 
-### Các khái niệm cơ bản
+### 2.2.2 Các khái niệm cơ bản
 
   https://www.keycloak.org/docs/latest/authorization_services/index.html#_overview
   - Resource: Có thể là  web page, a RESTFul resource, a file in your file system.
@@ -128,7 +128,7 @@ const routes: Routes = [
 ![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/d94f1c8f-d1ce-4903-89e5-92aba0526c72)
 
 
-### Manage resource server
+### 2.2.3 Manage resource server
   - Tạo Client Application
   - Enabling authorization services
     + Trong tab Authorization chứa các thông tin  
