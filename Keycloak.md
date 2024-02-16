@@ -23,8 +23,8 @@
         loadChildren: () => import('./modules/auth-callback/auth-callback.module').then((m) => m.AuthCallbackModule),
     },
 ```
-4. Setup auth-guard + auth service
-[auth-guard.ts.txt](https://github.com/quan1997ap/angular-app-note/files/14307831/auth-guard.ts.txt)
+4. Setup auth-guard + auth service: 
+[auth-guard.ts.txt](https://github.com/quan1997ap/angular-app-note/files/14307831/auth-guard.ts.txt) , 
 [auth.service.ts.txt](https://github.com/quan1997ap/angular-app-note/files/14307904/auth.service.ts.txt)
 
 ```
