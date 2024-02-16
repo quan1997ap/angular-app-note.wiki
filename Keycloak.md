@@ -104,7 +104,7 @@ const routes: Routes = [
       },
     ...
 ```
-## 2.2 Phân quyền keycloak
+## 2.2 Phân quyền keycloak - Authorization
 
 ### 2.2.1. 3 quy trình thiết yếu:
 
