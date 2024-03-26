@@ -120,6 +120,7 @@
 > * [ngTemplateOutlet](https://github.com/quan1997ap/angular-app-note/wiki/ngTemplateOutlet--%E2%80%90-ngTemplateOutletContext)
 > * [Intersection - Lazyload ](https://github.com/quan1997ap/angular-app-note/wiki/Intersection-%E2%80%90-Lazy-load)
 > * [Keycloak](https://github.com/quan1997ap/angular-app-note/wiki/Keycloak)
+> * [HTTPS for Angular](https://github.com/quan1997ap/angular-app-note/wiki/Config-https-localhost)
 
 ### **16. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
