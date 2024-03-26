@@ -14,6 +14,8 @@ Please follow the below command to create a hello-world project :
      
 In the first step, we will create a self-signed certificate with the help of OpenSSL. There are other open-source projects which offer OpenSSL, but I will be using Git Bash for the same.
 
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/0044096e-26fa-4eee-b86e-b41b1df180c9)
+
 Create a certificate configuration file inside a folder such as "C:\SSL", which will contain all the information to create the certificate.
 ```
 [req]
@@ -41,7 +43,13 @@ subjectAltName = @alt_names
 [alt_names]
 DNS.1 = localhost
 ```
-        
+       
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/ad3bb9f8-530e-4d86-a678-e9216989e052)
+ 
+
+![image](https://github.com/quan1997ap/angular-app-note/assets/38683698/75faa00e-e5f9-46eb-ba00-e572d98742ec)
+
+
 Save the above file as certificate.cnf.
 
 Open the git bash terminal, go to the create folder "C:\SSL" which contains the certificate.cnf, execute the below command to generate a certificate and the private key.
