@@ -17,7 +17,7 @@ class Collection<T, K> {
 }
 ```
 
-### Generics Extends type 
+## Generics Extends type 
 ```
 type HasAge = { age: number };
 
