@@ -121,6 +121,7 @@
 > * [Intersection - Lazyload ](https://github.com/quan1997ap/angular-app-note/wiki/Intersection-%E2%80%90-Lazy-load)
 > * [Keycloak](https://github.com/quan1997ap/angular-app-note/wiki/Keycloak)
 > * [HTTPS for Angular](https://github.com/quan1997ap/angular-app-note/wiki/Config-https-localhost)
+> * [Chạy Angular ở local](https://github.com/quan1997ap/angular-app-note/wiki/Ch%E1%BA%A1y-angular-local)
 
 ### **16. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
