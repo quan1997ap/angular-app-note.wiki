@@ -3,6 +3,7 @@
 > * [Ghi chú](https://github.com/quan1997ap/angular-app-note/wiki/T%C3%A0i-li%E1%BB%87u-hay)
 > * [Kích cỡ màn hình cơ bản](https://github.com/quan1997ap/angular-app-note/wiki/C%C3%A1c-m%C3%A0n-h%C3%ACnh-ph%E1%BB%95-th%C3%B4ng)
 > * [Web đẹp](https://github.com/quan1997ap/angular-app-note/wiki/Web-%C4%91%E1%BA%B9p)
+
 ### **1. Component**
 > * [Breadcrumbs](https://github.com/quan1997ap/angular-app-note/wiki/1.1.-Component---Breadcrumbs)
 > * [Scroll Spy](https://github.com/quan1997ap/angular-app-note/wiki/1.2.-Component----Scrollspy)
@@ -25,7 +26,7 @@
 > * [Overflow và Custom scroll](https://github.com/quan1997ap/angular-app-note/wiki/3.7.-Overflow-v%C3%A0-Custom-scroll)
 > * [BEM](https://github.com/quan1997ap/angular-app-note/wiki/3.6.-BEM)
 > * [Spacing](https://github.com/quan1997ap/angular-app-note/wiki/Spacing)
-
+> * [Style đẹp](https://github.com/quan1997ap/angular-app-note/wiki/Style-%C4%91%E1%BA%B9p)
 ### **5. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
