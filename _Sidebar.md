@@ -53,6 +53,7 @@
 > * [exports và module.exports](https://github.com/quan1997ap/angular-app-note/wiki/%E2%80%9Cexports%E2%80%9D-v%C3%A0-%E2%80%9Cmodule.exports%E2%80%9D)
 > * [Replace JS](https://github.com/quan1997ap/angular-app-note/wiki/5.1-Replace)
 > * [Generics-TypeScript](https://github.com/quan1997ap/angular-app-note/wiki/Generics-trong-TypeScript)
+
 ### **7. RXJS + Xử lý bất đồng bộ**
 > * [Setup](https://github.com/quan1997ap/angular-app-note/wiki/7.1-RXJS-:-Setup)
 > * [create / transformation / filder](https://github.com/quan1997ap/angular-app-note/wiki/6.1.-RXJS-:-creation--transformation--filtering)
@@ -83,6 +84,7 @@
 > * [Mat table](https://github.com/quan1997ap/angular-app-note/wiki/Mat-table)
 > * [ng-select](https://github.com/quan1997ap/angular-app-note/wiki/Ng-select)
 > * [konvajs](https://github.com/quan1997ap/angular-app-note/wiki/konvajs)
+
 ### **11. Test Note**
 > * [Lưu ý khi tạo list và edit](https://github.com/quan1997ap/angular-app-note/wiki/10.1.-Listing-Page---Edit-page)
 > * [GG translate](https://github.com/quan1997ap/angular-app-note/wiki/GG-translate)
@@ -123,6 +125,8 @@
 > * [Keycloak](https://github.com/quan1997ap/angular-app-note/wiki/Keycloak)
 > * [HTTPS for Angular](https://github.com/quan1997ap/angular-app-note/wiki/Config-https-localhost)
 > * [Chạy Angular ở local](https://github.com/quan1997ap/angular-app-note/wiki/Ch%E1%BA%A1y-angular-local)
+> * [Angular‐universal create](https://github.com/quan1997ap/angular-universal)
+> * [Angular‐universal seo](https://github.com/quan1997ap/angular-app-note/wiki/Angular%E2%80%90universal)
 
 ### **16. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
