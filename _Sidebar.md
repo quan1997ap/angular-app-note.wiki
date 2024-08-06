@@ -125,22 +125,24 @@
 > * [Keycloak](https://github.com/quan1997ap/angular-app-note/wiki/Keycloak)
 > * [HTTPS for Angular](https://github.com/quan1997ap/angular-app-note/wiki/Config-https-localhost)
 > * [Chạy Angular ở local](https://github.com/quan1997ap/angular-app-note/wiki/Ch%E1%BA%A1y-angular-local)
+
+### **16. Angular‐universal**
 > * [Angular‐universal create](https://github.com/quan1997ap/angular-universal)
 > * [Angular‐universal seo](https://github.com/quan1997ap/angular-app-note/wiki/Angular%E2%80%90universal)
 
-### **16. State-management**
+### **17. State-management**
 > * [State-management ngrx](https://github.com/quan1997ap/angular-app-note/wiki/ngrx---State-management)
 
-### **17. Câu hỏi hay. State-management**
+### **18. Câu hỏi hay. State-management**
 > * [Phỏng vấn](https://github.com/quan1997ap/angular-app-note/wiki/C%C3%A2u-h%E1%BB%8Fi-ph%E1%BB%8Fng-v%E1%BA%A5n)
 
-### **18. Git**
+### **19. Git**
 
 > * [Gộp nhiều commit thành 1 commit](https://github.com/quan1997ap/angular-app-note/wiki/G%E1%BB%99p-nhi%E1%BB%81u-commit-tr%C3%AAn-1-nh%C3%A1nh-th%C3%A0nh-1-commit)
 
 > * [End Of Line](https://github.com/quan1997ap/angular-app-note/wiki/End-Of-Line-(-CRLF-vs-LF-))
 
-### **19. Design patterns**
+### **20. Design patterns**
 > * [Dependency Injection Pattern](https://github.com/quan1997ap/angular-app-note/wiki/Dependency-Injection-Pattern)
 > * [SOLID Pattern]()
 > * [MVC Pattern]()
