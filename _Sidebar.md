@@ -27,6 +27,7 @@
 > * [BEM](https://github.com/quan1997ap/angular-app-note/wiki/3.6.-BEM)
 > * [Spacing](https://github.com/quan1997ap/angular-app-note/wiki/Spacing)
 > * [Style đẹp](https://github.com/quan1997ap/angular-app-note/wiki/Style-%C4%91%E1%BA%B9p)
+
 ### **5. Regular**
 > * [ViewChild / ViewChildren](https://github.com/quan1997ap/angular-app-note/wiki/4.1-ViewChild---ViewChildren)
 > * [ng content](https://github.com/quan1997ap/angular-app-note/wiki/4.3--ng-content)
@@ -100,6 +101,7 @@
 > * [Content-Security-Policy](https://github.com/quan1997ap/angular-app-note/wiki/Iframe----Content-Security-Policy)
 > * [SVN](https://github.com/quan1997ap/angular-app-note/wiki/13.-SVN)
 > * [CMS - Server](https://github.com/quan1997ap/angular-app-note/wiki/Centos---cmd)
+> * [ngrok Public web localhost](https://github.com/quan1997ap/angular-app-note/wiki/S%E1%BB%AD-d%E1%BB%A5ng-ngrok-cho-d%E1%BB%B1-%C3%A1n-t%E1%BB%AB-localhost-ra-ngo%C3%A0i-internet)
 
 ### **14. Set ENV**
 > * [Software ENV config](https://github.com/quan1997ap/angular-app-note/wiki/Angular-Config)
