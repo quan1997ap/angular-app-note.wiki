@@ -77,3 +77,5 @@ ngrok http 80
 
 ### 5. Kết quả
 ![image](https://github.com/user-attachments/assets/aeba1ddf-e6d4-439c-bd27-78859a99074d)
+
+Truy cập https://c3b0-118-70-184-62.ngrok-free.app để xem kết quả
