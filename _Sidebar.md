@@ -127,6 +127,7 @@
 > * [Keycloak](https://github.com/quan1997ap/angular-app-note/wiki/Keycloak)
 > * [HTTPS for Angular](https://github.com/quan1997ap/angular-app-note/wiki/Config-https-localhost)
 > * [Chạy Angular ở local](https://github.com/quan1997ap/angular-app-note/wiki/Ch%E1%BA%A1y-angular-local)
+> * [Run-Project-on-Host](https://github.com/quan1997ap/angular-app-note/wiki/Run-Project-on-Host)
 
 ### **16. Angular‐universal**
 > * [Angular‐universal create](https://github.com/quan1997ap/angular-universal)
