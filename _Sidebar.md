@@ -114,7 +114,7 @@
 > * [Cookie HTTPOnly](https://github.com/quan1997ap/angular-app-note/wiki/HTTPOnly,-Secure-v%E1%BB%9Bi-EXPRESS-NODEJS)
 > * [Passing authorization header for images ](https://github.com/quan1997ap/angular-app-note/wiki/Passing-authorization-header-for-images)
 > * [Nested Router](https://github.com/quan1997ap/angular-app-note/wiki/Angular-router)
-> * [Allow-cors](https://github.com/quan1997ap/angular-app-note/wiki/15.5-Allow-cors)
+> * [Allow-cors](https://github.com/quan1997ap/angular-app-note/wiki/15.5-Allow-cors-%E2%80%90-Proxy)
 > * [Video trick](https://github.com/quan1997ap/angular-app-note/wiki/17.-Video-trick)
 > * [Video Youtube](https://github.com/quan1997ap/angular-app-note/wiki/Iframe-youtube-API)
 > * [Skip Angular HTTP interceptor](https://github.com/quan1997ap/angular-app-note/wiki/Skip-an-Angular-HTTP-interceptor%3F)
