@@ -95,6 +95,7 @@
 > * [Extensions](https://github.com/quan1997ap/angular-app-note/wiki/11.2-Visual-studio-code-extension)
 > * [Không nhận gitignore](https://github.com/quan1997ap/angular-app-note/wiki/11.3-Visual-studio-code---Kh%C3%B4ng-nh%E1%BA%ADn-gitignore)
 > * [NVM](https://github.com/quan1997ap/angular-app-note/wiki/14.2-Ph%E1%BA%A7n-m%E1%BB%81m-th%C3%B4ng-d%E1%BB%A5ng---nvm) 
+> * [NVM-Thêm version từ file zip](https://github.com/quan1997ap/angular-app-note/wiki/14.2-nvm-th%C3%AAm-version-kh%C3%B4ng-install-%C4%91%C6%B0%E1%BB%A3c)
 
 ### **13. Nginx + Deploy**
 > * [Cài đặt Nginx Centos](https://github.com/quan1997ap/angular-app-note/wiki/Nginx)
