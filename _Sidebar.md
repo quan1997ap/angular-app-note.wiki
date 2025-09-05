@@ -151,3 +151,6 @@
 > * [SOLID Pattern]()
 > * [MVC Pattern]()
 
+
+### **21. Build Library**
+> * [Build Library + Mono repo](https://github.com/quan1997ap/angular-app-note/wiki/Build-th%C6%B0-vi%E1%BB%87n-v%E1%BB%9Bi-mono-repo)
